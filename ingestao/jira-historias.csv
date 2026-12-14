@@ -1,0 +1,469 @@
+﻿Issue key,Summary,Status,Sprint,Labels,Assignee,Description,Created,Resolved
+BRM-1004,Conciliação automática de recebíveis,Concluído,Q4S1,pilar 1,rafael.moreira,,2026-08-20,2026-09-01
+BRM-1006,Adensamento de brownfield no DC-SP1,Em Homologação,Q4S1,pilar 2,tiago.lima,,2026-08-20,2026-08-23
+BRM-1009,Provisionamento baremetal automatizado,Concluído,Q4S1,pilar 3,camila.reis,,2026-08-20,2026-09-02
+BRM-1012,Ciclo de firmware em todo o parque,Em Homologação,Q4S1,pilar 4,elisa.tavares,,2026-08-20,2026-08-28
+BRM-1013,Dashboard único de SLA,Cancelado,Q4S1,pilar 1,felipe.nunes,,2026-08-20,2026-08-24
+BRM-1016,Inventário automático do parque,Concluído,Q4S1,pilar 2,rafael.moreira,,2026-08-20,2026-08-30
+BRM-1018,Ciclo de firmware em todo o parque,Em andamento,Q4S1,pilar 3,juliana.prado,"Entrega: Ciclo de firmware em todo o parque
+De: 17% do parque desatualizado
+Para: 0%
+Público: 1.240 servidores físicos
+Contexto: Ciclo automatizado por Redfish, sem janela manual por rack.
+Atenção: fornecedor não confirmou o lote de memória — decisão até 16/12 (@compras)
+Destaque: não",2026-08-20,2026-08-26
+BRM-1021,Backup em fita para o cofre,Concluído,Q4S1,pilar 4,tiago.lima,,2026-08-20,2026-08-25
+BRM-1024,Automação de reset de senha,Concluído,Q4S1,pilar 1,juliana.prado,,2026-08-20,2026-08-29
+BRM-1026,Padrão único de rack,Concluído,Q4S1,pilar 2,elisa.tavares,,2026-08-20,2026-08-26
+BRM-1029,Telemetria de energia por rack,Cancelado,Q4S1,pilar 3,felipe.nunes,,2026-08-20,2026-08-23
+BRM-1032,Self-service de catálogo de infra,Em andamento,Q4S1,pilar 4,ana.clara,,2026-08-20,2026-09-02
+BRM-1033,Migração do ERP para o novo DC,Em andamento,Q4S1,pilar 1,juliana.prado,,2026-08-20,2026-08-23
+BRM-1036,Fila de boletos com retry automático,Concluído,Q4S1,pilar 2,elisa.tavares,,2026-08-20,2026-08-22
+BRM-1039,Antifraude com regra em tempo real,Concluído,Q4S1,pilar 3,felipe.nunes,,2026-08-20,2026-08-24
+BRM-1043,Observabilidade unificada dos serviços,Bloqueado,Q4S1,pilar 4,ana.clara,,2026-08-20,2026-08-22
+BRM-1047,Conciliação automática de recebíveis,Concluído,Q4S1,Não Planejado,tiago.lima,,2026-08-20,2026-08-30
+BRM-1049,Conciliação automática de recebíveis,Em andamento,"Q4S1, Q4S2",pilar 2,diego.moraes,"Entrega: Conciliação automática de recebíveis
+De: 4 h por lote
+Para: 11 min
+Público: 2.100 lotes/mês · backoffice
+Contexto: Elimina a conferência manual de planilhas no fechamento contábil.
+Atenção: nenhuma
+Destaque: não",2026-08-20,2026-08-29
+BRM-1053,Provisionamento baremetal automatizado,Concluído,Q4S1,pilar 3,rafael.moreira,,2026-08-20,2026-08-30
+BRM-1054,Ciclo de firmware em todo o parque,Em Homologação,Q4S1,pilar 4,bruno.sales,,2026-08-20,2026-09-01
+BRM-1055,Conciliação automática de recebíveis,Concluído,Q4S2,pilar 1,rafael.moreira,,2026-09-03,2026-09-14
+BRM-1058,Adensamento de brownfield no DC-SP1,Cancelado,Q4S2,pilar 2,felipe.nunes,,2026-09-03,2026-09-04
+BRM-1061,Provisionamento baremetal automatizado,Em andamento,Q4S2,pilar 3,ana.clara,,2026-09-03,2026-09-05
+BRM-1064,Ciclo de firmware em todo o parque,Em andamento,Q4S2,pilar 4,felipe.nunes,,2026-09-03,2026-09-03
+BRM-1067,Dashboard único de SLA,Concluído,Q4S2,pilar 1,camila.reis,,2026-09-03,2026-09-16
+BRM-1070,Automação de reset de senha,Concluído,Q4S2,pilar 2,juliana.prado,"Entrega: Automação de reset de senha
+De: 18 min por chamado
+Para: 40 s
+Público: 4.200 chamados/mês
+Contexto: O Service Desk devolve ao time o tempo gasto em atendimento repetitivo.
+Atenção: nenhuma
+Destaque: não",2026-09-03,2026-09-04
+BRM-1074,Decomissionamento de 96 servidores legados,Em andamento,Q4S2,pilar 3,felipe.nunes,,2026-09-03,2026-09-15
+BRM-1076,Backup em fita para o cofre,Concluído,Q4S2,pilar 4,felipe.nunes,,2026-09-03,2026-09-05
+BRM-1079,Automação de reset de senha,Concluído,Q4S2,pilar 1,ana.clara,,2026-09-03,2026-09-11
+BRM-1081,Padrão único de rack,Em Homologação,Q4S2,pilar 2,camila.reis,,2026-09-03,2026-09-10
+BRM-1083,Conciliação automática de recebíveis,Concluído,Q4S3,Não Planejado,gabriela.rocha,,2026-09-17,2026-09-20
+BRM-1084,Adensamento de brownfield no DC-SP1,Concluído,Q4S3,pilar 2,ana.clara,,2026-09-17,2026-09-18
+BRM-1085,Provisionamento baremetal automatizado,Em andamento,Q4S3,pilar 3,ana.clara,,2026-09-17,2026-09-21
+BRM-1089,Ciclo de firmware em todo o parque,Concluído,Q4S3,pilar 4,gabriela.rocha,,2026-09-17,2026-09-26
+BRM-1093,Dashboard único de SLA,Concluído,Q4S3,pilar 1,diego.moraes,,2026-09-17,2026-09-20
+BRM-1094,Inventário automático do parque,Concluído,Q4S3,pilar 2,diego.moraes,,2026-09-17,2026-09-23
+BRM-1098,Decomissionamento de 96 servidores legados,Em andamento,Q4S3,pilar 3,juliana.prado,,2026-09-17,2026-09-17
+BRM-1102,Contrato de suporte 24x7 para hardware crítico,Em Homologação,"Q4S3, Q4S4",pilar 4,ana.clara,"Entrega: Contrato de suporte 24x7 para hardware crítico
+De: 8 h de espera por peça
+Para: 2 h
+Público: 1.240 servidores cobertos
+Contexto: Cobertura formal para o parque que sustenta os serviços críticos.
+Atenção: jurídico travado na cláusula de SLA — assinatura até 18/12
+Destaque: não",2026-09-17,2026-09-20
+BRM-1106,Automação de reset de senha,Concluído,Q4S3,pilar 1,elisa.tavares,,2026-09-17,2026-09-20
+BRM-1107,Padrão único de rack,Concluído,Q4S3,pilar 2,felipe.nunes,,2026-09-17,2026-09-18
+BRM-1108,Telemetria de energia por rack,Em Homologação,Q4S3,pilar 3,rafael.moreira,,2026-09-17,2026-09-18
+BRM-1110,Self-service de catálogo de infra,Concluído,Q4S3,pilar 4,ana.clara,,2026-09-17,2026-09-30
+BRM-1114,Migração do ERP para o novo DC,Bloqueado,Q4S3,pilar 1,rafael.moreira,,2026-09-17,2026-09-23
+BRM-1117,Fila de boletos com retry automático,Bloqueado,Q4S3,pilar 2,bruno.sales,,2026-09-17,2026-09-23
+BRM-1121,Antifraude com regra em tempo real,Concluído,Q4S3,pilar 3,rafael.moreira,,2026-09-17,2026-09-26
+BRM-1122,Antifraude com regra em tempo real,Em andamento,Q4S3,pilar 4,felipe.nunes,"Entrega: Antifraude com regra em tempo real
+De: análise em lote noturna
+Para: decisão em 300 ms
+Público: 1,2 milhão de transações/dia
+Contexto: A fraude é barrada na hora, não no relatório do dia seguinte.
+Atenção: modelo ainda em calibração: falso positivo em 3% das compras
+Destaque: não",2026-09-17,2026-09-30
+BRM-1124,Conciliação automática de recebíveis,Concluído,Q4S3,pilar 1,tiago.lima,,2026-09-17,2026-09-18
+BRM-1125,Adensamento de brownfield no DC-SP1,Em Homologação,Q4S3,pilar 2,juliana.prado,,2026-09-17,2026-09-26
+BRM-1127,Provisionamento baremetal automatizado,Concluído,Q4S3,Não Planejado,diego.moraes,,2026-09-17,2026-09-27
+BRM-1130,Ciclo de firmware em todo o parque,Bloqueado,Q4S3,pilar 4,camila.reis,,2026-09-17,2026-09-20
+BRM-1133,Dashboard único de SLA,Concluído,Q4S3,pilar 1,bruno.sales,,2026-09-17,2026-09-24
+BRM-1136,Inventário automático do parque,Bloqueado,Q4S3,pilar 2,rafael.moreira,,2026-09-17,2026-09-24
+BRM-1137,Decomissionamento de 96 servidores legados,Concluído,Q4S3,pilar 3,bruno.sales,,2026-09-17,2026-09-19
+BRM-1140,Backup em fita para o cofre,Bloqueado,Q4S3,pilar 4,camila.reis,,2026-09-17,2026-09-21
+BRM-1142,Automação de reset de senha,Concluído,Q4S3,pilar 1,bruno.sales,,2026-09-17,2026-09-26
+BRM-1143,Padrão único de rack,Em Homologação,Q4S3,pilar 2,juliana.prado,,2026-09-17,2026-09-19
+BRM-1146,Telemetria de energia por rack,Concluído,Q4S3,pilar 3,felipe.nunes,,2026-09-17,2026-09-19
+BRM-1149,Self-service de catálogo de infra,Concluído,Q4S3,pilar 4,camila.reis,,2026-09-17,2026-09-20
+BRM-1152,Provisionamento baremetal automatizado,Concluído,Q4S3,pilar 1,rafael.moreira,"Entrega: Provisionamento baremetal automatizado
+De: 6 h de instalação manual
+Para: 35 min
+Público: 240 instalações/ano · 18 racks
+Contexto: PXE + Ironic: o rack sai do zero sem ninguém tocar na máquina.
+Atenção: homologação do cliente atrasada, risco de empurrar a virada
+Destaque: não",2026-09-17,2026-09-18
+BRM-1156,Fila de boletos com retry automático,Em andamento,Q4S3,plus,tiago.lima,,2026-09-17,2026-09-27
+BRM-1159,Antifraude com regra em tempo real,Concluído,Q4S3,pilar 3,diego.moraes,,2026-09-17,2026-09-25
+BRM-1160,Observabilidade unificada dos serviços,Concluído,Q4S3,pilar 4,tiago.lima,,2026-09-17,2026-09-25
+BRM-1161,Conciliação automática de recebíveis,Em andamento,Q4S3,pilar 1,tiago.lima,,2026-09-17,2026-09-23
+BRM-1163,Self-service de catálogo de infra,Concluído,Q4S3,pilar 2,rafael.moreira,"Entrega: Self-service de catálogo de infra
+De: 5 dias de espera
+Para: 40 minutos
+Público: 9 squads
+Contexto: A squad pede o ambiente e recebe sem abrir ticket para a infra.
+Atenção: time de segurança ainda não aprovou o fluxo de aprovação
+Destaque: não",2026-09-17,2026-09-22
+BRM-1165,Provisionamento baremetal automatizado,Em Homologação,Q4S3,pilar 3,camila.reis,,2026-09-17,2026-09-29
+BRM-1169,Ciclo de firmware em todo o parque,Cancelado,Q4S3,pilar 4,ana.clara,,2026-09-17,2026-09-30
+BRM-1171,Dashboard único de SLA,Cancelado,Q4S3,pilar 1,diego.moraes,,2026-09-17,2026-09-17
+BRM-1173,Inventário automático do parque,Em andamento,Q4S3,pilar 2,diego.moraes,,2026-09-17,2026-09-29
+BRM-1175,Decomissionamento de 96 servidores legados,Concluído,Q4S3,pilar 3,juliana.prado,,2026-09-17,2026-09-23
+BRM-1176,Backup em fita para o cofre,Em andamento,Q4S3,pilar 4,elisa.tavares,,2026-09-17,2026-09-22
+BRM-1177,Conciliação automática de recebíveis,Em Homologação,Q4S4,pilar 1,bruno.sales,,2026-10-01,2026-10-14
+BRM-1178,Adensamento de brownfield no DC-SP1,Cancelado,Q4S4,pilar 2,felipe.nunes,,2026-10-01,2026-10-07
+BRM-1181,Provisionamento baremetal automatizado,Bloqueado,Q4S4,pilar 3,bruno.sales,,2026-10-01,2026-10-03
+BRM-1184,Ciclo de firmware em todo o parque,Concluído,Q4S4,pilar 4,camila.reis,,2026-10-01,2026-10-12
+BRM-1187,Dashboard único de SLA,Concluído,Q4S4,pilar 1,juliana.prado,,2026-10-01,2026-10-07
+BRM-1189,Inventário automático do parque,Concluído,Q4S4,pilar 2,rafael.moreira,,2026-10-01,2026-10-09
+BRM-1191,Decomissionamento de 96 servidores legados,Concluído,Q4S4,pilar 3,camila.reis,,2026-10-01,2026-10-10
+BRM-1194,Backup em fita para o cofre,Em Homologação,Q4S4,pilar 4,bruno.sales,,2026-10-01,2026-10-09
+BRM-1197,Automação de reset de senha,Em Homologação,Q4S4,pilar 1,bruno.sales,,2026-10-01,2026-10-09
+BRM-1199,Padrão único de rack,Concluído,Q4S4,pilar 2,diego.moraes,,2026-10-01,2026-10-11
+BRM-1201,Telemetria de energia por rack,Em Homologação,Q4S4,pilar 3,felipe.nunes,,2026-10-01,2026-10-14
+BRM-1202,Self-service de catálogo de infra,Concluído,Q4S4,pilar 4,gabriela.rocha,,2026-10-01,2026-10-10
+BRM-1205,Migração do ERP para o novo DC,Concluído,Q4S4,pilar 1,ana.clara,,2026-10-01,2026-10-09
+BRM-1209,Fila de boletos com retry automático,Em andamento,Q4S4,pilar 2,tiago.lima,,2026-10-01,2026-10-11
+BRM-1210,Adensamento de brownfield no DC-SP1,Concluído,Q4S4,pilar 3,juliana.prado,"Entrega: Adensamento de brownfield no DC-SP1
+De: 64 servidores físicos
+Para: 45 servidores
+Público: mesma carga · DC-SP1
+Contexto: Libera 12 racks e reduz o consumo elétrico sem perder capacidade.
+Atenção: nenhuma
+Destaque: sim",2026-10-01,2026-10-14
+BRM-1212,Observabilidade unificada dos serviços,Em Homologação,Q4S4,pilar 4,ana.clara,,2026-10-01,2026-10-03
+BRM-1213,Conciliação automática de recebíveis,Concluído,Q4S4,pilar 1,gabriela.rocha,,2026-10-01,2026-10-14
+BRM-1214,Adensamento de brownfield no DC-SP1,Concluído,Q4S4,pilar 2,gabriela.rocha,,2026-10-01,2026-10-04
+BRM-1218,Provisionamento baremetal automatizado,Concluído,Q4S4,pilar 3,rafael.moreira,,2026-10-01,2026-10-13
+BRM-1219,Observabilidade unificada dos serviços,Concluído,Q4S4,pilar 4,felipe.nunes,"Entrega: Observabilidade unificada dos serviços
+De: 4 ferramentas separadas
+Para: 1 painel
+Público: 68 serviços
+Contexto: Um incidente, um rastro: log, métrica e trace no mesmo lugar.
+Atenção: nenhuma
+Destaque: sim",2026-10-01,2026-10-08
+BRM-1220,Dashboard único de SLA,Concluído,Q4S4,pilar 1,juliana.prado,,2026-10-01,2026-10-08
+BRM-1222,Inventário automático do parque,Em andamento,Q4S4,pilar 2,felipe.nunes,,2026-10-01,2026-10-10
+BRM-1225,Decomissionamento de 96 servidores legados,Cancelado,Q4S4,pilar 3,gabriela.rocha,,2026-10-01,2026-10-14
+BRM-1229,Backup em fita para o cofre,Em andamento,Q4S4,pilar 4,tiago.lima,,2026-10-01,2026-10-12
+BRM-1233,Automação de reset de senha,Concluído,Q4S4,pilar 1,bruno.sales,,2026-10-01,2026-10-13
+BRM-1237,Padrão único de rack,Em Homologação,Q4S4,pilar 2,juliana.prado,,2026-10-01,2026-10-12
+BRM-1240,Telemetria de energia por rack,Concluído,Q4S4,pilar 3,felipe.nunes,,2026-10-01,2026-10-02
+BRM-1242,Self-service de catálogo de infra,Concluído,Q4S4,pilar 4,tiago.lima,,2026-10-01,2026-10-12
+BRM-1244,Migração do ERP para o novo DC,Concluído,Q4S4,pilar 1,felipe.nunes,,2026-10-01,2026-10-08
+BRM-1248,Fila de boletos com retry automático,Concluído,Q4S4,pilar 2,diego.moraes,,2026-10-01,2026-10-13
+BRM-1249,Antifraude com regra em tempo real,Em andamento,Q4S4,pilar 3,diego.moraes,,2026-10-01,2026-10-08
+BRM-1250,Observabilidade unificada dos serviços,Bloqueado,Q4S4,pilar 4,diego.moraes,,2026-10-01,2026-10-14
+BRM-1254,Conciliação automática de recebíveis,Concluído,Q4S4,pilar 1,gabriela.rocha,,2026-10-01,2026-10-04
+BRM-1258,Adensamento de brownfield no DC-SP1,Concluído,Q4S4,pilar 2,rafael.moreira,,2026-10-01,2026-10-07
+BRM-1261,Provisionamento baremetal automatizado,Em Homologação,Q4S4,pilar 3,tiago.lima,,2026-10-01,2026-10-14
+BRM-1265,Ciclo de firmware em todo o parque,Bloqueado,Q4S4,pilar 4,felipe.nunes,,2026-10-01,2026-10-01
+BRM-1269,Dashboard único de SLA,Concluído,Q4S4,pilar 1,juliana.prado,,2026-10-01,2026-10-11
+BRM-1273,Inventário automático do parque,Concluído,Q4S4,pilar 2,rafael.moreira,,2026-10-01,2026-10-05
+BRM-1277,Decomissionamento de 96 servidores legados,Concluído,Q4S4,pilar 3,camila.reis,,2026-10-01,2026-10-13
+BRM-1281,Backup em fita para o cofre,Concluído,Q4S4,pilar 4,diego.moraes,,2026-10-01,2026-10-05
+BRM-1282,Automação de reset de senha,Concluído,Q4S4,pilar 1,rafael.moreira,,2026-10-01,2026-10-06
+BRM-1284,Padrão único de rack,Em Homologação,Q4S4,pilar 2,rafael.moreira,,2026-10-01,2026-10-13
+BRM-1285,Telemetria de energia por rack,Cancelado,Q4S4,pilar 3,rafael.moreira,,2026-10-01,2026-10-10
+BRM-1287,Self-service de catálogo de infra,Concluído,Q4S4,pilar 4,juliana.prado,,2026-10-01,2026-10-10
+BRM-1289,Migração do ERP para o novo DC,Concluído,Q4S4,pilar 1,camila.reis,,2026-10-01,2026-10-03
+BRM-1290,Fila de boletos com retry automático,Em andamento,Q4S4,pilar 2,bruno.sales,,2026-10-01,2026-10-02
+BRM-1291,Antifraude com regra em tempo real,Bloqueado,Q4S4,pilar 3,diego.moraes,,2026-10-01,2026-10-07
+BRM-1293,Observabilidade unificada dos serviços,Concluído,Q4S4,pilar 4,ana.clara,,2026-10-01,2026-10-02
+BRM-1296,Conciliação automática de recebíveis,Em andamento,Q4S4,pilar 1,juliana.prado,,2026-10-01,2026-10-13
+BRM-1297,Adensamento de brownfield no DC-SP1,Concluído,Q4S4,pilar 2,camila.reis,,2026-10-01,2026-10-02
+BRM-1300,Telemetria de energia por rack,Concluído,Q4S4,pilar 3,diego.moraes,"Entrega: Telemetria de energia por rack
+De: leitura manual mensal
+Para: coleta a cada 5 min
+Público: 480 racks
+Contexto: Consumo por rack visível em tempo real para o time de capacidade.
+Atenção: nenhuma
+Destaque: sim",2026-10-01,2026-10-06
+BRM-1304,Ciclo de firmware em todo o parque,Em Homologação,Q4S4,pilar 4,felipe.nunes,,2026-10-01,2026-10-11
+BRM-1307,Decomissionamento de 96 servidores legados,Concluído,Q4S4,pilar 1,elisa.tavares,"Entrega: Decomissionamento de 96 servidores legados
+De: 96 servidores ligados
+Para: 0 em produção
+Público: R$ 2,3 M/ano
+Contexto: Carga migrada para o parque novo e equipamento devolvido ao fornecedor.
+Atenção: nenhuma
+Destaque: sim",2026-10-01,2026-10-07
+BRM-1310,Inventário automático do parque,Concluído,Q4S4,pilar 2,juliana.prado,,2026-10-01,2026-10-05
+BRM-1314,Decomissionamento de 96 servidores legados,Concluído,Q4S4,pilar 3,gabriela.rocha,,2026-10-01,2026-10-11
+BRM-1318,Contenção de superaquecimento no DC-RJ2,Concluído,Q4S4,pilar 4,elisa.tavares,"Entrega: Contenção de superaquecimento no DC-RJ2
+De: 40 min de indisponibilidade
+Para: 4 min
+Público: 31 serviços críticos
+Contexto: Alerta por sensor de temperatura e failover automático de rack.
+Atenção: peça de reposição do sensor com prazo de 10 dias
+Destaque: sim",2026-10-01,2026-10-04
+BRM-1321,Backup em fita para o cofre,Concluído,Q4S4,pilar 1,bruno.sales,"Entrega: Backup em fita para o cofre
+De: 9 h de janela
+Para: 40 min
+Público: 80 TB/mês
+Contexto: A janela de backup deixa de competir com o horário de pico.
+Atenção: dependência do time de rede para liberar a VLAN
+Destaque: sim",2026-10-01,2026-10-09
+BRM-1322,Padrão único de rack,Concluído,Q4S4,pilar 2,ana.clara,,2026-10-01,2026-10-12
+BRM-1326,Telemetria de energia por rack,Concluído,Q4S4,pilar 3,elisa.tavares,,2026-10-01,2026-10-11
+BRM-1330,Self-service de catálogo de infra,Concluído,Q4S4,plus,ana.clara,,2026-10-01,2026-10-07
+BRM-1333,Conciliação automática de recebíveis,Aberto,Q4S5,pilar 1,diego.moraes,,2026-10-15,2026-10-26
+BRM-1336,Adensamento de brownfield no DC-SP1,Aberto,Q4S5,pilar 2,bruno.sales,,2026-10-15,2026-10-19
+BRM-1338,Provisionamento baremetal automatizado,Aberto,Q4S5,pilar 3,juliana.prado,,2026-10-15,2026-10-26
+BRM-1340,Ciclo de firmware em todo o parque,Aberto,Q4S5,pilar 4,bruno.sales,,2026-10-15,2026-10-26
+BRM-1343,Dashboard único de SLA,Concluído,Q4S5,pilar 1,bruno.sales,,2026-10-15,2026-10-18
+BRM-1346,Inventário automático do parque,Aberto,Q4S5,Não Planejado,bruno.sales,,2026-10-15,2026-10-15
+BRM-1347,Decomissionamento de 96 servidores legados,Em andamento,Q4S5,pilar 3,tiago.lima,,2026-10-15,2026-10-25
+BRM-1351,Backup em fita para o cofre,Aberto,Q4S5,plus,elisa.tavares,,2026-10-15,2026-10-22
+BRM-1355,Automação de reset de senha,Aberto,Q4S5,pilar 1,bruno.sales,,2026-10-15,2026-10-28
+BRM-1359,Padrão único de rack,Aberto,Q4S5,pilar 2,elisa.tavares,,2026-10-15,2026-10-16
+BRM-1360,Telemetria de energia por rack,Aberto,Q4S5,pilar 3,bruno.sales,,2026-10-15,2026-10-16
+BRM-1362,Self-service de catálogo de infra,Aberto,Q4S5,pilar 4,gabriela.rocha,,2026-10-15,2026-10-24
+BRM-1364,Migração do ERP para o novo DC,Em andamento,Q4S5,pilar 1,elisa.tavares,,2026-10-15,2026-10-19
+BRM-1368,Fila de boletos com retry automático,Aberto,Q4S5,pilar 2,gabriela.rocha,,2026-10-15,2026-10-26
+BRM-1369,Antifraude com regra em tempo real,Concluído,Q4S5,pilar 3,ana.clara,,2026-10-15,2026-10-19
+BRM-1370,Inventário automático do parque,Aberto,Q4S5,pilar 4,rafael.moreira,"Entrega: Inventário automático do parque
+De: planilha trimestral
+Para: coleta diária
+Público: 100% do parque
+Contexto: O inventário deixa de ser foto e passa a ser série histórica.
+Atenção: capacidade do storage no limite: precisa de compra aprovada
+Destaque: não",2026-10-15,2026-10-21
+BRM-1374,Conciliação automática de recebíveis,Em andamento,Q4S5,pilar 1,rafael.moreira,,2026-10-15,2026-10-18
+BRM-1377,Adensamento de brownfield no DC-SP1,Em andamento,Q4S5,pilar 2,elisa.tavares,,2026-10-15,2026-10-16
+BRM-1379,Provisionamento baremetal automatizado,Concluído,Q4S5,pilar 3,gabriela.rocha,,2026-10-15,2026-10-25
+BRM-1381,Padrão único de rack,Aberto,Q4S5,pilar 4,bruno.sales,"Entrega: Padrão único de rack
+De: 3 padrões de rack
+Para: 1 padrão
+Público: 212 racks · 9 data centers
+Contexto: Densidade e energia iguais em todo lugar: menos improviso na expansão.
+Atenção: janela de manutenção depende do cliente — confirmar até 18/12
+Destaque: não",2026-10-15,2026-10-28
+BRM-1383,Dashboard único de SLA,Aberto,Q4S5,pilar 1,bruno.sales,,2026-10-15,2026-10-24
+BRM-1386,Inventário automático do parque,Aberto,Q4S5,pilar 2,bruno.sales,,2026-10-15,2026-10-26
+BRM-1390,Decomissionamento de 96 servidores legados,Concluído,Q4S5,pilar 3,elisa.tavares,,2026-10-15,2026-10-22
+BRM-1391,Backup em fita para o cofre,Em andamento,Q4S5,pilar 4,camila.reis,,2026-10-15,2026-10-24
+BRM-1394,Automação de reset de senha,Aberto,Q4S5,pilar 1,gabriela.rocha,,2026-10-15,2026-10-24
+BRM-1395,Padrão único de rack,Concluído,Q4S5,pilar 2,bruno.sales,,2026-10-15,2026-10-24
+BRM-1396,Telemetria de energia por rack,Em andamento,Q4S5,pilar 3,felipe.nunes,,2026-10-15,2026-10-25
+BRM-1400,Self-service de catálogo de infra,Concluído,Q4S5,pilar 4,gabriela.rocha,,2026-10-15,2026-10-21
+BRM-1404,Migração do ERP para o novo DC,Concluído,Q4S5,pilar 1,diego.moraes,,2026-10-15,2026-10-20
+BRM-1407,Fila de boletos com retry automático,Em andamento,Q4S5,pilar 2,camila.reis,,2026-10-15,2026-10-21
+BRM-1411,Antifraude com regra em tempo real,Aberto,Q4S5,pilar 3,felipe.nunes,,2026-10-15,2026-10-15
+BRM-1415,Observabilidade unificada dos serviços,Aberto,Q4S5,pilar 4,juliana.prado,,2026-10-15,2026-10-27
+BRM-1419,Conciliação automática de recebíveis,Concluído,Q4S5,pilar 1,rafael.moreira,,2026-10-15,2026-10-25
+BRM-1423,Adensamento de brownfield no DC-SP1,Aberto,Q4S5,pilar 2,camila.reis,,2026-10-15,2026-10-24
+BRM-1427,Provisionamento baremetal automatizado,Em andamento,Q4S5,pilar 3,ana.clara,,2026-10-15,2026-10-19
+BRM-1429,Ciclo de firmware em todo o parque,Concluído,Q4S5,pilar 4,elisa.tavares,,2026-10-15,2026-10-16
+BRM-1430,Dashboard único de SLA,Concluído,Q4S5,pilar 1,ana.clara,,2026-10-15,2026-10-26
+BRM-1432,Dashboard único de SLA,Aberto,Q4S5,plus,juliana.prado,"Entrega: Dashboard único de SLA
+De: planilha semanal
+Para: painel ao vivo
+Público: 120 gestores
+Contexto: Uma fonte só de SLA para operação e para a diretoria.
+Atenção: nenhuma
+Destaque: não",2026-10-15,2026-10-22
+BRM-1433,Decomissionamento de 96 servidores legados,Em andamento,Q4S5,pilar 3,bruno.sales,,2026-10-15,2026-10-23
+BRM-1436,Backup em fita para o cofre,Aberto,Q4S5,pilar 4,elisa.tavares,,2026-10-15,2026-10-18
+BRM-1440,Automação de reset de senha,Em andamento,Q4S5,pilar 1,gabriela.rocha,,2026-10-15,2026-10-23
+BRM-1442,Padrão único de rack,Concluído,Q4S5,pilar 2,diego.moraes,,2026-10-15,2026-10-20
+BRM-1445,Migração do ERP para o novo DC,Concluído,Q4S5,pilar 3,gabriela.rocha,"Entrega: Migração do ERP para o novo DC
+De: janela de 8 h
+Para: 2 h
+Público: 31 serviços críticos
+Contexto: A virada do ERP passa a caber em uma madrugada, com rollback ensaiado.
+Atenção: nenhuma
+Destaque: não",2026-10-15,2026-10-24
+BRM-1449,Self-service de catálogo de infra,Concluído,Q4S5,pilar 4,elisa.tavares,,2026-10-15,2026-10-20
+BRM-1452,Fila de boletos com retry automático,Em andamento,Q4S5,pilar 1,camila.reis,"Entrega: Fila de boletos com retry automático
+De: 1,8% de falha
+Para: 0,2%
+Público: 740 mil boletos/mês
+Contexto: A fila se recupera sozinha e o cliente não vê o erro.
+Atenção: nenhuma
+Destaque: não",2026-10-15,2026-10-28
+BRM-1454,Fila de boletos com retry automático,Concluído,Q4S5,pilar 2,diego.moraes,,2026-10-15,2026-10-18
+BRM-1458,Antifraude com regra em tempo real,Aberto,Q4S5,pilar 3,diego.moraes,,2026-10-15,2026-10-21
+BRM-1460,Observabilidade unificada dos serviços,Aberto,Q4S5,plus,juliana.prado,,2026-10-15,2026-10-28
+BRM-1464,Conciliação automática de recebíveis,Aberto,Q4S5,pilar 1,rafael.moreira,,2026-10-15,2026-10-26
+BRM-1466,Adensamento de brownfield no DC-SP1,Aberto,Q4S5,pilar 2,tiago.lima,,2026-10-15,2026-10-16
+BRM-1467,Contenção de varredura de portas no perímetro,Concluído,Q4S1,Não Planejado,rafael.moreira,"Entrega: Contenção de varredura de portas no perímetro
+De: 3 dias de exposição
+Para: 4 h
+Público: Borda de internet · 2 DCs
+Contexto: bloqueio em firewall + revisão de regra
+Destaque: não",2026-08-20,2026-08-20
+BRM-1468,Reparo emergencial de link no DC-RJ2,Concluído,Q4S1,Não Planejado,juliana.prado,"Entrega: Reparo emergencial de link no DC-RJ2
+De: 2 quedas na semana
+Para: 0 quedas
+Público: 48 serviços internos
+Contexto: fornecedor trocou a placa de acesso
+Destaque: não",2026-08-20,2026-08-22
+BRM-1469,Restauração de VM de homologação,Concluído,Q4S1,Não Planejado,tiago.lima,"Entrega: Restauração de VM de homologação
+De: teste parado
+Para: 1 dia
+Público: 12 analistas
+Contexto: snapshot corrompido após upgrade de host
+Destaque: não",2026-08-20,2026-08-24
+BRM-1470,Ajuste de retenção de log fiscal,Concluído,Q4S1,Não Planejado,ana.clara,"Entrega: Ajuste de retenção de log fiscal
+De: 35 dias
+Para: 60 dias
+Público: Auditoria fiscal
+Contexto: exigência chegou fora do ciclo
+Destaque: não",2026-08-20,2026-08-26
+BRM-1471,Substituição de disco em SAN,Em Homologação,Q4S1,Imprevisto,bruno.sales,"Entrega: Substituição de disco em SAN
+De: volume degradado
+Para: RAID íntegro
+Público: 180 VMs
+Contexto: disco falhou no fim de semana
+Destaque: não",2026-08-20,2026-08-28
+BRM-1472,Abertura de ambiente para o fornecedor,Em andamento,Q4S1,Imprevisto,camila.reis,"Entrega: Abertura de ambiente para o fornecedor
+De: 4 dias de espera
+Para: 6 h
+Público: Time de integração
+Contexto: pedido do fornecedor com prazo de auditoria
+Destaque: não",2026-08-20,2026-08-30
+BRM-1473,Correção de fila travada no middleware,Concluído,Q4S2,Não Planejado,rafael.moreira,"Entrega: Correção de fila travada no middleware
+De: 1.200 mensagens paradas
+Para: 0 paradas
+Público: Boleto e PIX
+Contexto: fila travou após deploy de filial
+Destaque: não",2026-09-03,2026-09-03
+BRM-1474,Renegociação de contrato de link metropolitano,Concluído,Q4S2,Não Planejado,juliana.prado,"Entrega: Renegociação de contrato de link metropolitano
+De: R$ 18 mil/mês
+Para: R$ 15 mil/mês
+Público: Orçamento de rede
+Contexto: fornecedor abriu janela de renovação
+Destaque: não",2026-09-03,2026-09-05
+BRM-1475,Atendimento a auditoria interna de acessos,Concluído,Q4S2,Não Planejado,tiago.lima,"Entrega: Atendimento a auditoria interna de acessos
+De: planilha manual
+Para: relatório automático
+Público: Segurança da informação
+Contexto: pedido com prazo de 5 dias
+Destaque: não",2026-09-03,2026-09-07
+BRM-1476,Patch emergencial de TLS no gateway,Concluído,Q4S2,Não Planejado,ana.clara,"Entrega: Patch emergencial de TLS no gateway
+De: 1.1
+Para: 1.3
+Público: 320 integrações
+Contexto: fornecedor desativou a versão antiga
+Destaque: não",2026-09-03,2026-09-09
+BRM-1477,Troca de switch em janela noturna,Em Homologação,Q4S2,Imprevisto,bruno.sales,"Entrega: Troca de switch em janela noturna
+De: porta instável
+Para: link estável
+Público: Racks do DC-SP1
+Contexto: equipamento com defeito intermitente
+Destaque: não",2026-09-03,2026-09-11
+BRM-1478,Conciliação manual de recebíveis,Em andamento,Q4S2,Imprevisto,camila.reis,"Entrega: Conciliação manual de recebíveis
+De: 2 dias de atraso
+Para: mesmo dia
+Público: Financeiro
+Contexto: arquivo do parceiro veio em layout novo
+Destaque: não",2026-09-03,2026-09-13
+BRM-1479,Ajuste de limite de PIX para o agronegócio,Concluído,Q4S3,Não Planejado,rafael.moreira,"Entrega: Ajuste de limite de PIX para o agronegócio
+De: R$ 50 mil/dia
+Para: R$ 200 mil/dia
+Público: 1.400 produtores
+Contexto: pedido comercial com data de safra
+Destaque: não",2026-09-17,2026-09-17
+BRM-1480,Recuperação de tabela corrompida no ERP,Concluído,Q4S3,Não Planejado,juliana.prado,"Entrega: Recuperação de tabela corrompida no ERP
+De: sistema bloqueado
+Para: 6 h de operação
+Público: Retaguarda inteira
+Contexto: falha de storage na madrugada
+Destaque: não",2026-09-17,2026-09-19
+BRM-1481,Correção de relatório regulatório,Concluído,Q4S3,Não Planejado,tiago.lima,"Entrega: Correção de relatório regulatório
+De: entrega manual
+Para: automática
+Público: Compliance
+Contexto: mudança de leiaute do regulador
+Destaque: não",2026-09-17,2026-09-21
+BRM-1482,Contingência do extrato na indisponibilidade,Concluído,Q4S3,Não Planejado,ana.clara,"Entrega: Contingência do extrato na indisponibilidade
+De: fora do ar
+Para: leitura
+Público: 1,2 M de clientes
+Contexto: requisito surgido em comitê de risco
+Destaque: não",2026-09-17,2026-09-23
+BRM-1483,Migração de fila do middleware,Em Homologação,Q4S3,Imprevisto,bruno.sales,"Entrega: Migração de fila do middleware
+De: 2 filas legadas
+Para: 4 filas novas
+Público: Times de aplicação
+Contexto: fim de suporte da versão
+Destaque: não",2026-09-17,2026-09-25
+BRM-1484,Suporte a campanha de antecipação,Em andamento,Q4S3,Imprevisto,camila.reis,"Entrega: Suporte a campanha de antecipação
+De: sem ambiente
+Para: ambiente pronto
+Público: Marketing e Produtos
+Contexto: campanha antecipada em 3 semanas
+Destaque: não",2026-09-17,2026-09-27
+BRM-1485,Correção da fila de boletos em produção,Concluído,Q4S4,Não Planejado,rafael.moreira,"Entrega: Correção da fila de boletos em produção
+De: fila parada
+Para: 0 paradas
+Público: 2.300 empresas
+Contexto: registro duplicado travou o processamento
+Destaque: não",2026-10-01,2026-10-01
+BRM-1486,Ajuste de firewall para a nova API,Concluído,Q4S4,Não Planejado,juliana.prado,"Entrega: Ajuste de firewall para a nova API
+De: porta fechada
+Para: liberada
+Público: 12 integrações
+Contexto: integração entrou fora do planejado
+Destaque: não",2026-10-01,2026-10-03
+BRM-1487,Recuperação de backup do ERP,Concluído,Q4S4,Não Planejado,tiago.lima,"Entrega: Recuperação de backup do ERP
+De: backup falhou
+Para: backup íntegro
+Público: Retaguarda inteira
+Contexto: fita com erro no cofre
+Destaque: não",2026-10-01,2026-10-05
+BRM-1488,Atendimento a incidente de superaquecimento,Concluído,Q4S4,Não Planejado,ana.clara,"Entrega: Atendimento a incidente de superaquecimento
+De: 2 h de indisponibilidade
+Para: 20 min
+Público: 31 serviços críticos
+Contexto: sensor do DC-RJ2 falhou
+Destaque: não",2026-10-01,2026-10-07
+BRM-1489,Troca de certificado do portal,Em Homologação,Q4S4,Imprevisto,bruno.sales,"Entrega: Troca de certificado do portal
+De: 3 dias para expirar
+Para: renovado
+Público: Clientes PJ
+Contexto: certificado venceu fora do calendário
+Destaque: não",2026-10-01,2026-10-09
+BRM-1490,Carga manual de cadastro para a campanha,Em andamento,Q4S4,Imprevisto,camila.reis,"Entrega: Carga manual de cadastro para a campanha
+De: 4 h de digitação
+Para: 40 min
+Público: Time de cadastro
+Contexto: arquivo do parceiro sem layout
+Destaque: não",2026-10-01,2026-10-11
+BRM-1491,Contenção de ataque de força bruta no SSO,Concluído,Q4S5,Não Planejado,rafael.moreira,"Entrega: Contenção de ataque de força bruta no SSO
+De: 900 tentativas/h
+Para: 0 bloqueios
+Público: Todo o portal
+Contexto: origem fora do país, sem aviso prévio
+Destaque: não",2026-10-15,2026-10-15
+BRM-1492,Correção de cálculo de tarifa no extrato,Concluído,Q4S5,Não Planejado,juliana.prado,"Entrega: Correção de cálculo de tarifa no extrato
+De: divergência de centavos
+Para: 0 divergências
+Público: Clientes PF
+Contexto: erro apontado pelo atendimento
+Destaque: não",2026-10-15,2026-10-17
+BRM-1493,Renovação do contrato de suporte de hardware,Concluído,Q4S5,Não Planejado,tiago.lima,"Entrega: Renovação do contrato de suporte de hardware
+De: vence em 20/11
+Para: renovado
+Público: 4 DCs
+Contexto: negociação antecipada pelo fornecedor
+Destaque: não",2026-10-15,2026-10-19
+BRM-1494,Ajuste de capacidade do storage,Concluído,Q4S5,Não Planejado,ana.clara,"Entrega: Ajuste de capacidade do storage
+De: 87% usado
+Para: 61% usado
+Público: 180 VMs
+Contexto: crescimento acima do previsto
+Destaque: não",2026-10-15,2026-10-21
+BRM-1495,Recuperação de índice do banco de crédito,Em Homologação,Q4S5,Imprevisto,bruno.sales,"Entrega: Recuperação de índice do banco de crédito
+De: consulta lenta
+Para: consulta normal
+Público: 2.100 operações/dia
+Contexto: índice corrompido após manutenção
+Destaque: não",2026-10-15,2026-10-23
+BRM-1496,Suporte ao fechamento contábil do trimestre,Em andamento,Q4S5,Imprevisto,camila.reis,"Entrega: Suporte ao fechamento contábil do trimestre
+De: 3 dias de fechamento
+Para: 1 dia
+Público: Controladoria
+Contexto: pedido do fechamento de dezembro
+Destaque: não",2026-10-15,2026-10-25

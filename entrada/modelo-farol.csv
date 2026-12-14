@@ -1,0 +1,23 @@
+Issue key,Summary,Status,Sprint,Labels,Assignee,Description
+FAR-1,"Conciliação automática de recebíveis",Done,Q4S4,"pilar 2",ana.souza,"Entrega: Conciliação automática de recebíveis
+De: 4 h por lote
+Para: 11 min
+Público: 2.100 lotes/mês · backoffice
+Contexto: Elimina a conferência manual de planilhas no fechamento contábil.
+Atenção: nenhuma
+Destaque: sim"
+FAR-2,"Correção da fila de boletos em produção",Done,Q4S4,"pilar 2 plus",bruno.lima,"Entrega: Fila de boletos sem represamento
+De: 9% de rejeição
+Para: 0,2%
+Público: 31 mil clientes · PJ
+Contexto: O represamento virava chamado no BAU na manhã seguinte.
+Atenção: nenhuma
+Destaque: sim"
+FAR-3,"Faturamento integrado ao core",In Progress,Q4S4,"pilar 3",carla.dias,"Entrega: Faturamento integrado ao core
+De: 6 sistemas
+Para: 1 core
+Público: 41 mil faturas/mês
+Atenção: depende da janela de manutenção. Decisão até 12/12
+Destaque: não"
+FAR-4,"Card cancelado por mudança de escopo",Cancelled,Q4S4,"pilar 4",diego.rocha,
+FAR-5,"Início da migração do câmbio multi-região",To Do,Q4S5,"pilar 3",ana.souza,

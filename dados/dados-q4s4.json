@@ -1,0 +1,264 @@
+{
+  "meta": {
+    "sprint": "Q4S4",
+    "fechamento": "09/12/2026",
+    "assunto": "FAROL Computing · Visão Produtos · Q4S4: 6 entregas e 1 decisão que precisa de você",
+    "preheader": "Q4S4 · 6 entregas no ar · 412 mil clientes impactados · 3 PLUS+ absorvidos · 1 decisão pendente",
+    "headline": "O crédito que levava *1 dia útil* agora resolve em 3 segundos.",
+    "subtitulo": "6 entregas no ar · 3 de 4 pilares ativados · 412 mil clientes sentiram a diferença",
+    "fontes": "Jira FAROL-CREDITO · ServiceNow · fechamento em 09/12/2026 às 18h",
+    "demo": true,
+    "marca": "FAROL",
+    "periodo": "Q4 · 2026",
+    "marcaSufixo": "Computing",
+    "visao": "Visão Produtos",
+    "icone": true
+  },
+  "kpis": [
+    {
+      "valor": "6",
+      "rotulo": "entregas no ar",
+      "delta": "+2 vs Q4S3",
+      "tom": "up"
+    },
+    {
+      "valor": "412 mil",
+      "rotulo": "clientes impactados",
+      "delta": "maior marca do trimestre",
+      "tom": "up"
+    },
+    {
+      "valor": "R$ 1,2 M",
+      "rotulo": "custo evitado por ano",
+      "delta": "3 processos automatizados",
+      "tom": "neutro"
+    },
+    {
+      "valor": "96%",
+      "rotulo": "de SLA no BAU",
+      "delta": "41 atendimentos ServiceNow",
+      "tom": "neutro"
+    }
+  ],
+  "entregas": [
+    {
+      "pilar": 1,
+      "titulo": "Simulação de crédito no app, sem passar pela agência",
+      "de": "1 dia útil",
+      "para": "3 segundos",
+      "publico": "340 mil clientes · app PF",
+      "contexto": "Antes o cliente ia à agência e voltava no dia seguinte. Agora resolve em uma tela.",
+      "status": "ENTREGUE",
+      "plus": false
+    },
+    {
+      "pilar": 1,
+      "titulo": "Extrato com busca por estabelecimento",
+      "de": "6 telas",
+      "para": "1 busca",
+      "publico": "120 mil clientes · app PF",
+      "contexto": "O cliente acha a compra pelo nome do lojista, sem navegar mês a mês.",
+      "status": "ENTREGUE",
+      "plus": false
+    },
+    {
+      "pilar": 2,
+      "titulo": "Conciliação automática de recebíveis",
+      "de": "4 h por lote",
+      "para": "11 min",
+      "publico": "2.100 lotes/mês · backoffice",
+      "contexto": "Elimina a conferência manual de planilhas no fechamento contábil.",
+      "status": "ENTREGUE",
+      "plus": false
+    },
+    {
+      "pilar": 0,
+      "titulo": "Correção da fila de boletos em produção",
+      "de": "9% de rejeição",
+      "para": "0,2%",
+      "publico": "31 mil clientes · PJ",
+      "contexto": "Incidente de novembro resolvido em 3 dias, sem parar a sprint.",
+      "status": "ENTREGUE",
+      "plus": true
+    },
+    {
+      "pilar": 3,
+      "titulo": "Câmbio migrado para a nova plataforma",
+      "de": "1 deploy/mês",
+      "para": "12 deploys/dia",
+      "publico": "100% do tráfego · câmbio",
+      "contexto": "Mesma funcionalidade, agora com entrega contínua e rollback em minutos.",
+      "status": "ENTREGUE",
+      "plus": false
+    },
+    {
+      "pilar": 4,
+      "titulo": "Oferta pré-aprovada de consórcio no app",
+      "de": "1,8% de conversão",
+      "para": "4,3%",
+      "publico": "R$ 380 mil/mês · consórcio",
+      "contexto": "A oferta chega no momento em que o cliente consulta o limite.",
+      "status": "ENTREGUE",
+      "plus": false
+    }
+  ],
+  "pilares": [
+    {
+      "id": 1,
+      "nome": "Centralidade do Cliente",
+      "cor": "#CC092F",
+      "planejado": 2,
+      "nota": ""
+    },
+    {
+      "id": 2,
+      "nome": "Eficiência Operacional",
+      "cor": "#2E90FA",
+      "planejado": 3,
+      "nota": "1 card transbordou para Q4S5"
+    },
+    {
+      "id": 3,
+      "nome": "Modernização",
+      "cor": "#12B76A",
+      "planejado": 1,
+      "nota": ""
+    },
+    {
+      "id": 4,
+      "nome": "Receita & Novos Negócios",
+      "cor": "#EE2E6B",
+      "planejado": 2,
+      "nota": "1 card cancelado após mudança de escopo"
+    }
+  ],
+  "nao_planejado": {
+    "plus": {
+      "total": 3,
+      "itens": [
+        {
+          "nome": "Correção da fila de boletos",
+          "nota": "incidente em produção"
+        },
+        {
+          "nome": "Ajuste de limite de PIX para o agronegócio",
+          "nota": "pedido da rede"
+        },
+        {
+          "nome": "Contingência do extrato na indisponibilidade",
+          "nota": "risco regulatório"
+        }
+      ]
+    },
+    "bau": {
+      "atendimentos": 41,
+      "sla": "96%",
+      "ofensores": [
+        {
+          "nome": "Acesso e senha",
+          "qtd": 18
+        },
+        {
+          "nome": "Erro de integração",
+          "qtd": 11
+        }
+      ],
+      "nota": "Volume 18% acima da média por causa do incidente de boletos."
+    },
+    "origens": [
+      {
+        "nome": "Não Planejado",
+        "qtd": 3
+      }
+    ]
+  },
+  "sprints": [
+    {
+      "nome": "Q4S4",
+      "planejado": 8,
+      "entregue": 6
+    }
+  ],
+  "backlog": [
+    {
+      "nome": "Encerrados",
+      "qtd": 34,
+      "cor": "#12B76A"
+    },
+    {
+      "nome": "Abertos",
+      "qtd": 12,
+      "cor": "#2E90FA"
+    },
+    {
+      "nome": "Transbordados",
+      "qtd": 4,
+      "cor": "#F79009"
+    },
+    {
+      "nome": "Cancelados",
+      "qtd": 2,
+      "cor": "#8A8A96"
+    }
+  ],
+  "atencao": [
+    {
+      "severidade": "bloqueia",
+      "titulo": "Faturamento integrado ao core depende da janela de manutenção",
+      "risco": "Sem decisão até 12/12, a entrega escorrega um sprint inteiro.",
+      "dono": "@time-core",
+      "pedido": "decisão até 12/12"
+    },
+    {
+      "severidade": "bloqueia",
+      "titulo": "Homologação do novo limite de PIX parada na terceirizada",
+      "risco": "Ambiente liberado só em 16/12 coloca o go-live de 19/12 em risco.",
+      "dono": "@infra",
+      "pedido": "liberação do ambiente até 15/12"
+    },
+    {
+      "severidade": "risco",
+      "titulo": "Cobertura de férias na semana de 22/12",
+      "risco": "Com 2 dos 5 devs fora, o SLA do BAU cai para cerca de 85%.",
+      "dono": "gestão da squad",
+      "pedido": "remanejar 1 pessoa de outra frente"
+    },
+    {
+      "severidade": "observacao",
+      "titulo": "3 cards fecharam sem registro de atenção",
+      "risco": "Ausência de registro não é ausência de risco no fechamento.",
+      "dono": "POs",
+      "pedido": "preencher o campo até 11/12"
+    }
+  ],
+  "atencao_rodape": "2 itens em acompanhamento sem ação necessária nesta sprint.",
+  "proxima": {
+    "sprint": "Q4S5",
+    "abertura": "12/12/2026",
+    "itens": [
+      "Faturamento integrado ao core (condicionado à decisão de 12/12)",
+      "Novo limite de PIX em produção",
+      "Início da migração do câmbio para multi-região"
+    ],
+    "cta": "Ver o farol completo (interativo)",
+    "cta_url": "#"
+  },
+  "glossario": [
+    {
+      "termo": "PLUS+",
+      "def": "entrega feita sem estar no plano da sprint"
+    },
+    {
+      "termo": "BAU",
+      "def": "atendimentos do dia a dia abertos no ServiceNow"
+    },
+    {
+      "termo": "Transbordo",
+      "def": "card que não fechou e foi carregado para a sprint seguinte"
+    },
+    {
+      "termo": "Pilar",
+      "def": "frente estratégica usada para classificar a entrega"
+    }
+  ]
+}

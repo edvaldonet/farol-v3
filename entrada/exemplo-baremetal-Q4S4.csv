@@ -1,0 +1,33 @@
+Chave;Resumo;Status;Sprint;Etiquetas;Responsável;Tipo;Descrição
+BRM-412;Adensamento de brownfield no DC-RJ2;Done;Q4S4;pilar 1;rafael.moreira;História;"Entrega: Adensamento de brownfield no DC-RJ2
+Impacto: 64 servidores -> 45 servidores | 30% menos footprint · 12 racks liberados | capacidade
+Atenção: nenhuma"
+BRM-355;Descomissionamento de 96 servidores legados;Done;Q4S4;pilar 1;tiago.nunes;História;"Entrega: Descomissionamento de 96 servidores legados
+Impacto: 96 servidores ligados -> 0 em produção | R$ 2,3 M/ano · 4,1 MWh | custo
+Atenção: nenhuma"
+BRM-388;Provisionamento baremetal automatizado (PXE + Ironic);Done;Q4S4;pilar 2;juliana.prado;História;"Entrega: Provisionamento baremetal automatizado
+Impacto: 6 h de instalação manual -> 35 min | 240 instalações/ano · 18 racks | tempo
+Atenção: nenhuma"
+BRM-415;Inventário automático do parque via Redfish;Done;Q4S4;"pilar 2, plus";juliana.prado;História;"Entrega: Inventário automático do parque via Redfish
+Impacto: planilha trimestral -> coleta diária | 100% do parque físico | volume
+Atenção: nenhuma"
+BRM-401;Ciclo de firmware em todo o parque físico;Done;Q4S4;pilar 3;rafael.moreira;História;"Entrega: Ciclo de firmware em 100% do parque
+Impacto: 17% do parque desatualizado -> 0% | 1.240 servidores físicos | percentual
+Atenção: nenhuma"
+BRM-377;Padrão único de rack (densidade e energia);Done;Q4S4;pilar 3;juliana.prado;História;"Entrega: Padrão único de rack em 9 data centers
+Impacto: 3 padrões de rack -> 1 | 212 racks padronizados | volume
+Atenção: nenhuma"
+BRM-390;Substituição de 12 switches ToR fora de garantia;Done;Q4S4;"pilar 4, plus";tiago.nunes;História;"Entrega: Substituição de 12 switches ToR fora de garantia
+Impacto: 12 links em risco -> 0 | 6 racks do DC-SP1 | volume
+Atenção: nenhuma"
+BRM-402;Contenção de superaquecimento no DC-RJ2;Done;Q4S4;"pilar 4, plus";rafael.moreira;Incidente;"Entrega: Contenção do incidente de superaquecimento no DC-RJ2
+Impacto: 40 min de indisponibilidade -> 4 min | 31 serviços críticos | tempo
+Atenção: nenhuma"
+BRM-430;Migração de 30 cargas para o novo padrão de rack;In Progress;Q4S4;pilar 1;rafael.moreira;História;"Atenção: janela de manutenção do core limita a 2 cargas por madrugada"
+BRM-421;Ciclo de vida do hardware EOL 2026;In Progress;Q4S4;pilar 3;tiago.nunes;Épico;"Atenção: depende do CAPEX aprovado. Decisão até 15/12"
+BRM-433;Contrato de suporte 24x7 para hardware crítico;Blocked;Q4S4;pilar 4;juliana.prado;Tarefa;"Atenção: jurídico travado na cláusula de SLA. Assinatura até 18/12"
+BRM-399;Automação de telemetria de energia;Cancelled;Q4S4;pilar 4;tiago.nunes;História;"Atenção: escopo absorvido pelo projeto de inventário"
+BRM-440;Segundo ciclo de adensamento no DC-SP1;To Do;Q4S5;pilar 1;rafael.moreira;História;
+BRM-441;Rollout do padrão único de rack em 4 DCs;To Do;Q4S5;pilar 3;juliana.prado;História;
+BRM-442;Renovação de 60 servidores no EOL 2026;To Do;Q4S5;pilar 3;tiago.nunes;Épico;
+BRM-443;Portal de autoatendimento para provisionamento;To Do;Q4S5;pilar 2;juliana.prado;História;

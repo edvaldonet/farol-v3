@@ -1,0 +1,91 @@
+﻿number,type,category,cmdb_ci,risk,short_description,start_date,state
+CHG0030001,Change,Rede e conectividade,dcrj2-esx11,moderate,Habilitar VLAN de produção no rack novo,2026-09-08,closed
+CHG0030002,Change,Banco de dados,brm-db-02,moderate,Habilitar VLAN de produção no rack novo,2026-09-03,closed
+CHG0030003,Change,Software - Aplicação,dcrj2-esx07,low,Habilitar VLAN de produção no rack novo,2026-10-09,closed
+CHG0030004,Change,Rede e conectividade,brm-api-07,moderate,Ativar regra de firewall para o novo DC,2026-09-09,closed
+CHG0030005,Change,Armazenamento,dcsp1-esx05,high,Ativar regra de firewall para o novo DC,2026-10-13,closed
+CHG0030006,Change,Banco de dados,dcsp1-esx05,high,Habilitar VLAN de produção no rack novo,2026-09-26,closed
+CHG0030007,Change,Banco de dados,dcrj2-esx14,low,Habilitar VLAN de produção no rack novo,2026-08-25,closed
+CHG0030008,Change,Acesso e senha,brm-db-02,moderate,Aplicar patch de segurança no SO,2026-10-09,closed
+CHG0030009,Change,Rede e conectividade,dcsp1-esx03,low,Ajustar pool de conexões do banco,2026-09-13,scheduled
+CHG0030010,Change,Sistema operacional,dcrj2-esx11,moderate,Ajustar pool de conexões do banco,2026-10-06,scheduled
+CHG0030011,Change,Armazenamento,dcsp1-esx05,low,Rotacionar certificado do gateway,2026-09-29,scheduled
+CHG0030012,Change,Banco de dados,dcrj2-esx14,high,Ativar regra de firewall para o novo DC,2026-10-17,closed
+CHG0030013,Change,Hardware - Memória,dcrj2-esx08,low,Ajustar pool de conexões do banco,2026-09-10,scheduled
+CHG0030014,Change,Banco de dados,dcsp1-san02,low,Rotacionar certificado do gateway,2026-09-03,scheduled
+CHG0030015,Change,Rede e conectividade,dcsp1-esx05,moderate,Rotacionar certificado do gateway,2026-09-15,closed
+CHG0030016,Change,Banco de dados,dcrj2-esx11,low,Ativar regra de firewall para o novo DC,2026-08-22,closed
+CHG0030017,Change,Armazenamento,brm-api-07,high,Atualizar agente de monitoração,2026-08-25,closed
+CHG0030018,Change,Acesso e senha,dcrj2-esx11,moderate,Aumentar LUN de backup,2026-09-21,scheduled
+CHG0030019,Change,Acesso e senha,dcrj2-esx11,moderate,Ajustar pool de conexões do banco,2026-10-11,scheduled
+CHG0030020,Change,Rede e conectividade,dcrj2-san01,moderate,Habilitar VLAN de produção no rack novo,2026-10-28,closed
+CHG0030021,Change,Hardware - Memória,brm-db-02,high,Atualizar agente de monitoração,2026-09-14,closed
+CHG0030022,Change,Acesso e senha,brm-db-02,moderate,Atualizar agente de monitoração,2026-09-12,closed
+CHG0030023,Change,Acesso e senha,dcrj2-esx08,moderate,Rotacionar certificado do gateway,2026-10-03,closed
+CHG0030024,Change,Hardware - Memória,brm-api-07,moderate,Reiniciar cluster de aplicação,2026-09-13,closed
+CHG0030025,Change,Rede e conectividade,dcrj2-esx08,moderate,Habilitar VLAN de produção no rack novo,2026-09-20,closed
+CHG0030026,Change,Software - Aplicação,dcsp1-san02,high,Aplicar patch de segurança no SO,2026-08-20,closed
+CHG0030027,Change,Acesso e senha,brm-app-04,high,Upgrade de firmware do switch,2026-10-07,closed
+CHG0030028,Change,Sistema operacional,brm-api-07,moderate,Aplicar patch de segurança no SO,2026-10-25,closed
+CHG0030029,Change,Sistema operacional,dcrj2-esx07,moderate,Troca de pente de memória,2026-09-01,closed
+CHG0030030,Change,Hardware - Memória,dcsp1-esx05,moderate,Aumentar LUN de backup,2026-09-18,closed
+CHG0030031,Change,Hardware - Memória,dcsp1-esx05,high,Troca de pente de memória,2026-08-28,closed
+CHG0030032,Change,Software - Aplicação,dcrj2-esx11,low,Upgrade de firmware do switch,2026-09-12,closed
+CHG0030033,Change,Software - Aplicação,brm-app-04,moderate,Habilitar VLAN de produção no rack novo,2026-09-06,closed
+CHG0030034,Change,Hardware - Memória,dcrj2-san01,high,Aplicar patch de segurança no SO,2026-09-04,closed
+CHG0030035,Change,Software - Aplicação,dcrj2-esx08,moderate,Atualizar agente de monitoração,2026-09-17,closed
+CHG0030036,Change,Hardware - Memória,dcrj2-esx14,moderate,Habilitar VLAN de produção no rack novo,2026-09-04,closed
+CHG0030037,Change,Hardware - Memória,dcsp1-esx03,high,Reiniciar cluster de aplicação,2026-10-14,closed
+CHG0030038,Change,Armazenamento,brm-app-04,high,Aplicar patch de segurança no SO,2026-09-18,closed
+CHG0030039,Change,Rede e conectividade,dcsp1-san02,low,Habilitar VLAN de produção no rack novo,2026-10-06,closed
+CHG0030040,Change,Rede e conectividade,dcsp1-esx03,low,Aplicar patch de segurança no SO,2026-10-05,scheduled
+CHG0030041,Change,Armazenamento,dcsp1-esx05,high,Atualizar agente de monitoração,2026-08-21,closed
+CHG0030042,Change,Sistema operacional,dcrj2-san01,high,Ativar regra de firewall para o novo DC,2026-10-15,scheduled
+CHG0030043,Change,Rede e conectividade,dcsp1-san02,moderate,Upgrade de firmware do switch,2026-10-10,closed
+CHG0030044,Change,Banco de dados,brm-app-04,moderate,Upgrade de firmware do switch,2026-08-28,closed
+CHG0030045,Change,Rede e conectividade,dcrj2-esx14,moderate,Troca de pente de memória,2026-09-05,closed
+CHG0030046,Change,Software - Aplicação,dcrj2-esx14,moderate,Atualizar agente de monitoração,2026-08-30,closed
+CHG0030047,Change,Sistema operacional,dcrj2-esx08,low,Aumentar LUN de backup,2026-09-28,scheduled
+CHG0030048,Change,Acesso e senha,dcsp1-esx03,high,Troca de pente de memória,2026-10-09,scheduled
+CHG0030049,Change,Banco de dados,dcrj2-san01,low,Aumentar LUN de backup,2026-10-24,closed
+CHG0030050,Change,Banco de dados,brm-db-02,low,Upgrade de firmware do switch,2026-09-12,scheduled
+CHG0030051,Change,Acesso e senha,brm-app-04,moderate,Aumentar LUN de backup,2026-09-01,closed
+CHG0030052,Change,Software - Aplicação,brm-db-02,high,Troca de pente de memória,2026-10-11,closed
+CHG0030053,Change,Rede e conectividade,brm-db-02,high,Troca de pente de memória,2026-09-23,closed
+CHG0030054,Change,Rede e conectividade,dcrj2-esx07,high,Habilitar VLAN de produção no rack novo,2026-09-28,closed
+CHG0030055,Change,Sistema operacional,dcsp1-esx03,moderate,Habilitar VLAN de produção no rack novo,2026-08-25,closed
+CHG0030056,Change,Rede e conectividade,dcrj2-esx11,moderate,Reiniciar cluster de aplicação,2026-09-02,closed
+CHG0030057,Change,Software - Aplicação,brm-db-02,low,Ajustar pool de conexões do banco,2026-09-28,closed
+CHG0030058,Change,Software - Aplicação,dcsp1-san02,moderate,Troca de pente de memória,2026-09-16,scheduled
+CHG0030059,Change,Acesso e senha,brm-app-04,high,Aplicar patch de segurança no SO,2026-09-04,scheduled
+CHG0030060,Change,Rede e conectividade,dcrj2-esx14,moderate,Troca de pente de memória,2026-10-15,closed
+CHG0030061,Change,Hardware - Memória,dcsp1-esx05,moderate,Habilitar VLAN de produção no rack novo,2026-08-27,closed
+CHG0030062,Change,Software - Aplicação,brm-api-07,low,Troca de pente de memória,2026-10-09,closed
+CHG0030063,Change,Banco de dados,dcsp1-san02,moderate,Reiniciar cluster de aplicação,2026-09-24,scheduled
+CHG0030064,Change,Acesso e senha,dcrj2-esx11,moderate,Upgrade de firmware do switch,2026-10-20,closed
+CHG0030065,Change,Hardware - Memória,dcrj2-esx11,moderate,Ajustar pool de conexões do banco,2026-08-26,scheduled
+CHG0030066,Change,Rede e conectividade,dcsp1-esx03,high,Ativar regra de firewall para o novo DC,2026-09-13,closed
+CHG0030067,Change,Rede e conectividade,brm-api-07,moderate,Atualizar agente de monitoração,2026-08-27,closed
+CHG0030068,Change,Banco de dados,dcsp1-esx03,moderate,Aumentar LUN de backup,2026-09-07,closed
+CHG0030069,Change,Acesso e senha,dcrj2-esx14,high,Habilitar VLAN de produção no rack novo,2026-09-24,scheduled
+CHG0030070,Change,Banco de dados,dcrj2-san01,low,Troca de pente de memória,2026-10-28,scheduled
+CHG0030071,Change,Armazenamento,brm-db-02,moderate,Habilitar VLAN de produção no rack novo,2026-09-25,scheduled
+CHG0030072,Change,Hardware - Memória,dcsp1-esx05,moderate,Rotacionar certificado do gateway,2026-08-27,closed
+CHG0030073,Change,Armazenamento,brm-api-07,moderate,Ajustar pool de conexões do banco,2026-09-27,closed
+CHG0030074,Change,Rede e conectividade,dcrj2-esx07,high,Rotacionar certificado do gateway,2026-10-27,scheduled
+CHG0030075,Change,Hardware - Memória,brm-api-07,high,Habilitar VLAN de produção no rack novo,2026-09-14,closed
+CHG0030076,Change,Software - Aplicação,dcrj2-esx07,moderate,Rotacionar certificado do gateway,2026-10-07,scheduled
+CHG0030077,Change,Banco de dados,brm-api-07,high,Rotacionar certificado do gateway,2026-09-13,scheduled
+CHG0030078,Change,Rede e conectividade,brm-api-07,moderate,Habilitar VLAN de produção no rack novo,2026-09-30,closed
+CHG0030079,Change,Armazenamento,dcsp1-esx03,moderate,Rotacionar certificado do gateway,2026-10-03,scheduled
+CHG0030080,Change,Acesso e senha,dcrj2-esx14,moderate,Aumentar LUN de backup,2026-08-23,closed
+CHG0030081,Change,Banco de dados,dcsp1-esx03,high,Upgrade de firmware do switch,2026-09-21,closed
+CHG0030082,Change,Armazenamento,brm-db-02,low,Reiniciar cluster de aplicação,2026-09-02,closed
+CHG0030083,Change,Sistema operacional,brm-api-07,high,Ativar regra de firewall para o novo DC,2026-10-16,closed
+CHG0030084,Change,Sistema operacional,dcrj2-esx11,moderate,Ajustar pool de conexões do banco,2026-10-01,closed
+CHG0030085,Change,Software - Aplicação,dcrj2-esx11,moderate,Aplicar patch de segurança no SO,2026-10-10,closed
+CHG0030086,Change,Armazenamento,dcrj2-esx11,moderate,Troca de pente de memória,2026-10-06,closed
+CHG0030087,Change,Rede e conectividade,dcrj2-esx11,moderate,Reiniciar cluster de aplicação,2026-10-05,closed
+CHG0030088,Change,Software - Aplicação,brm-api-07,high,Aumentar LUN de backup,2026-09-12,closed
+CHG0030089,Change,Hardware - Memória,dcrj2-esx07,moderate,Rotacionar certificado do gateway,2026-10-07,closed
+CHG0030090,Change,Sistema operacional,brm-app-04,moderate,Troca de pente de memória,2026-09-29,scheduled

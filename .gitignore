@@ -1,0 +1,35 @@
+# snapshots de backup (170 MB) e saidas de empacotamento
+.backup/
+dist/
+# a pasta de envio as vezes nasce com espaco no fim do nome ("ENVIO "), que o
+# Windows nem aceita criar; o glob cobre as duas formas
+ENVIO*/
+*.zip
+*.bundle
+
+# versoes completas geradas por src/versionar.py (pesam dezenas de MB)
+versoes/
+
+# copias extraidas de um pacote gerado por src/empacotar.py
+FAROL-transporte-*/
+FAROL-email-*/
+FAROL-leve-*/
+
+# lixo de execucao
+__pycache__/
+*.pyc
+*.pyo
+
+# export bruto do chat: as transcricoes em historico/*.md ja viajam
+chat*.json
+# dumps crus de sessao do VS Code (conversa inteira, sem valor de projeto)
+historico/vscode-chatSessions/
+
+# figura exportada solta na raiz: o lugar dela e saida/ (versao datada do
+# artefato). Sao 2 a 3 MB por arquivo e o `git add -A` levava sem avisar.
+/farol-*.png
+
+# sistema
+.DS_Store
+Thumbs.db
+*.swp

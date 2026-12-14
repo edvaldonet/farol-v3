@@ -1,0 +1,95 @@
+Issue key,Summary,Status,Sprint,Labels,Assignee,Description
+BRM-501,Adensamento de brownfield no DC-SP1,Concluído,Q4S5,pilar 2,rafael.moreira,"Entrega: Segundo ciclo de adensamento no DC-SP1
+De: 64 servidores físicos
+Para: 45 servidores
+Público: 12 racks · 480 VMs
+Contexto: Libera espaço e energia sem comprar hardware novo.
+Atenção: nenhuma
+Destaque: sim"
+BRM-502,Provisionamento self-service no catálogo,Done,Q4S5,pilar 1,tiago.nunes,"Entrega: Provisionamento self-service pelo catálogo
+De: 5 dias úteis
+Para: 40 min
+Público: 1.100 servidores/ano
+Contexto: Tira o pedido da fila manual e devolve o tempo ao time de infra.
+Atenção: nenhuma
+Destaque: sim"
+BRM-503,Renovação de 60 servidores fora de suporte (EOL 2026),In Progress,Q4S5,pilar 4,gustavo.contin,"Entrega: Renovação de 60 servidores fora de suporte
+De: 60 servidores EOL
+Para: 0 em risco
+Público: 4 DCs · 100% do parque
+Contexto: Evita parada por falta de peça e aponta de segurança.
+Atenção: depende do CAPEX aprovado até 15/12 — gestão de infra
+Destaque: sim"
+BRM-504,Telemetria de energia em 100% dos racks,Done,Q4S5,pilar 3,camila.rocha,"Entrega: Telemetria de energia em todo o parque
+De: 320 racks medidos
+Para: 480 racks
+Público: 100% do parque · 4 DCs
+Contexto: Consumo por rack deixa de ser estimativa e vira medição.
+Atenção: nenhuma
+Destaque: sim"
+BRM-505,Decomissionamento de 32 servidores legados,Done,Q4S5,pilar 4,rafael.moreira,"Entrega: Decomissionamento de servidores legados
+De: 32 servidores ligados
+Para: 0 em produção
+Público: R$ 780 mil/ano · 1,4 MWh
+Contexto: Corta licença, energia e garantia de máquina que ninguém usava.
+Atenção: nenhuma
+Destaque: sim"
+BRM-506,Rollout do padrão único de rack em 4 DCs,Done,Q4S5,pilar 1,tiago.nunes,"Entrega: Padrão único de rack em quatro DCs
+De: 3 padrões distintos
+Para: 1 padrão
+Público: 480 racks · 4 DCs
+Contexto: Peça e procedimento únicos reduzem erro de instalação.
+Atenção: nenhuma
+Destaque: não"
+BRM-507,Automação de atualização de firmware em lote,Done,Q4S5,pilar 2,camila.rocha,"Entrega: Atualização de firmware em lote
+De: 6 h por servidor
+Para: 20 min por lote
+Público: 1.240 servidores
+Contexto: Fecha a janela de exposição de firmware desatualizado.
+Destaque: não"
+BRM-508,Inventário automático do parque via Redfish,Done,Q4S5,plus pilar 3,gustavo.contin,"Entrega: Inventário automático do parque
+De: planilha trimestral
+Para: coleta diária
+Público: 100% do parque
+Contexto: Fim do inventário manual que envelhecia no primeiro mês.
+Atenção: nenhuma
+Destaque: sim"
+BRM-509,Contenção do incidente de superaquecimento no DC-RJ2,Done,Q4S5,plus pilar 4,rafael.moreira,"Entrega: Contenção do superaquecimento no DC-RJ2
+De: 4 alertas/dia
+Para: 0 alertas
+Público: 96 racks · DC-RJ2
+Contexto: Estabiliza a temperatura sem parar a operação.
+Atenção: nenhuma
+Destaque: não"
+BRM-510,Substituição de 12 switches ToR fora de garantia,Done,Q4S5,plus pilar 3,camila.rocha,"Entrega: Troca de switches sem cobertura
+De: 12 switches fora de garantia
+Para: 0
+Público: 96 racks
+Contexto: Elimina o ponto único sem contrato de suporte.
+Atenção: nenhuma
+Destaque: não"
+BRM-511,Janela de manutenção do core ampliada,In Progress,Q4S5,pilar 2,tiago.nunes,"Entrega: Janela do core ampliada para migração
+De: 2 cargas por madrugada
+Para: 6 cargas
+Público: 3 sistemas críticos
+Contexto: Acelera a migração sem estender o prazo do programa.
+Atenção: precisa de janela extra de 4 h em 16/12 — time-core
+Destaque: não"
+BRM-512,Homologação das novas lâminas de servidor,Blocked,Q4S5,pilar 1,gustavo.contin,"Entrega: Homologação das novas lâminas
+De: 6 semanas de fila
+Para: 1 semana
+Público: 120 lâminas/ano
+Contexto: Encurta o tempo entre a compra e a produção.
+Atenção: ambiente de homologação parado na terceirizada até 15/12
+Destaque: não"
+BRM-513,Ajuste de refrigeração do DC-RJ2,Carried over,Q4S5,pilar 4,rafael.moreira,"Entrega: Ajuste de refrigeração do DC-RJ2
+De: 3 corredores quentes
+Para: 0
+Público: 96 racks
+Contexto: Estabiliza a temperatura no pico do verão.
+Atenção: transbordou para o Q4S6 por falta de peça
+Destaque: não"
+BRM-514,Revisão de escopo do projeto de inventário,Cancelled,Q4S5,pilar 3,camila.rocha,
+BRM-601,Segundo ciclo de adensamento no DC-RJ1,To Do,Q4S6,pilar 2,rafael.moreira,
+BRM-602,Renovação de 60 servidores fora de suporte (fase 2),To Do,Q4S6,pilar 4,gustavo.contin,
+BRM-603,Automação de patch de hypervisor,To Do,Q4S6,pilar 2,tiago.nunes,

@@ -1,0 +1,161 @@
+﻿number,type,parent,category,cmdb_ci,short_description,state,assignment_group
+CTASK040001,Change Task,CHG0030001,Armazenamento,dcrj2-esx14,Agendar janela com o cliente,work_in_progress,Service Desk
+CTASK040002,Change Task,CHG0030017,Hardware - Memória,dcrj2-san01,Testar serviço após a mudança,work_in_progress,Rede
+CTASK040003,Change Task,CHG0030009,Sistema operacional,dcrj2-esx07,Executar backup pré-mudança,work_in_progress,Sustentação Aplicações
+CTASK040004,Change Task,CHG0030067,Banco de dados,brm-app-04,Executar backup pré-mudança,open,Rede
+CTASK040005,Change Task,CHG0030044,Software - Aplicação,dcsp1-esx05,Agendar janela com o cliente,closed_complete,Sustentação Aplicações
+CTASK040006,Change Task,CHG0030003,Rede e conectividade,dcrj2-esx14,Comunicar usuários afetados,closed_complete,Rede
+CTASK040007,Change Task,CHG0030003,Banco de dados,brm-app-04,Agendar janela com o cliente,closed_complete,Service Desk
+CTASK040008,Change Task,CHG0030084,Sistema operacional,dcrj2-esx07,Conferir rollback,work_in_progress,Infra Baremetal
+CTASK040009,Change Task,CHG0030077,Hardware - Memória,brm-api-07,Validar slot antes da troca,closed_complete,Infra Baremetal
+CTASK040010,Change Task,CHG0030089,Hardware - Memória,dcrj2-san01,Conferir rollback,open,Infra Baremetal
+CTASK040011,Change Task,CHG0030071,Acesso e senha,dcsp1-san02,Comunicar usuários afetados,closed_complete,Rede
+CTASK040012,Change Task,CHG0030089,Armazenamento,brm-api-07,Validar slot antes da troca,work_in_progress,Sustentação Aplicações
+CTASK040013,Change Task,CHG0030085,Hardware - Memória,brm-api-07,Testar serviço após a mudança,work_in_progress,Rede
+CTASK040014,Change Task,CHG0030054,Sistema operacional,dcrj2-esx08,Testar serviço após a mudança,closed_complete,Service Desk
+CTASK040015,Change Task,CHG0030015,Sistema operacional,dcrj2-esx08,Conferir rollback,closed_complete,Rede
+CTASK040016,Change Task,CHG0030034,Sistema operacional,brm-app-04,Agendar janela com o cliente,work_in_progress,Sustentação Aplicações
+CTASK040017,Change Task,CHG0030038,Rede e conectividade,dcrj2-esx07,Testar serviço após a mudança,open,Rede
+CTASK040018,Change Task,CHG0030089,Software - Aplicação,dcsp1-esx05,Agendar janela com o cliente,closed_complete,Infra Baremetal
+CTASK040019,Change Task,CHG0030086,Hardware - Memória,dcrj2-esx08,Testar serviço após a mudança,open,Rede
+CTASK040020,Change Task,CHG0030012,Sistema operacional,brm-app-04,Validar slot antes da troca,closed_complete,Service Desk
+CTASK040021,Change Task,CHG0030083,Rede e conectividade,dcsp1-san02,Executar backup pré-mudança,work_in_progress,Sustentação Aplicações
+CTASK040022,Change Task,CHG0030007,Hardware - Memória,dcrj2-esx11,Validar slot antes da troca,work_in_progress,Service Desk
+CTASK040023,Change Task,CHG0030087,Acesso e senha,dcrj2-san01,Comunicar usuários afetados,closed_complete,Infra Baremetal
+CTASK040024,Change Task,CHG0030006,Hardware - Memória,dcrj2-esx11,Comunicar usuários afetados,closed_complete,Service Desk
+CTASK040025,Change Task,CHG0030046,Software - Aplicação,brm-db-02,Executar backup pré-mudança,closed_complete,Service Desk
+CTASK040026,Change Task,CHG0030044,Rede e conectividade,dcrj2-esx08,Conferir rollback,open,Sustentação Aplicações
+CTASK040027,Change Task,CHG0030035,Sistema operacional,dcrj2-san01,Comunicar usuários afetados,open,Sustentação Aplicações
+CTASK040028,Change Task,CHG0030084,Sistema operacional,dcrj2-esx11,Validar slot antes da troca,closed_complete,Infra Baremetal
+CTASK040029,Change Task,CHG0030021,Hardware - Memória,dcrj2-san01,Testar serviço após a mudança,open,Sustentação Aplicações
+CTASK040030,Change Task,CHG0030024,Banco de dados,dcrj2-san01,Executar backup pré-mudança,closed_complete,Rede
+CTASK040031,Change Task,CHG0030062,Software - Aplicação,dcrj2-esx08,Conferir rollback,open,Infra Baremetal
+CTASK040032,Change Task,CHG0030009,Acesso e senha,brm-api-07,Executar backup pré-mudança,closed_complete,Rede
+CTASK040033,Change Task,CHG0030086,Sistema operacional,dcsp1-esx05,Testar serviço após a mudança,closed_complete,Sustentação Aplicações
+CTASK040034,Change Task,CHG0030085,Armazenamento,dcrj2-esx14,Conferir rollback,work_in_progress,Sustentação Aplicações
+CTASK040035,Change Task,CHG0030020,Sistema operacional,brm-app-04,Testar serviço após a mudança,closed_complete,Infra Baremetal
+CTASK040036,Change Task,CHG0030083,Rede e conectividade,brm-app-04,Conferir rollback,open,Rede
+CTASK040037,Change Task,CHG0030010,Sistema operacional,dcsp1-san02,Executar backup pré-mudança,closed_complete,Service Desk
+CTASK040038,Change Task,CHG0030036,Hardware - Memória,brm-app-04,Agendar janela com o cliente,open,Sustentação Aplicações
+CTASK040039,Change Task,CHG0030031,Hardware - Memória,dcsp1-san02,Conferir rollback,open,Infra Baremetal
+CTASK040040,Change Task,CHG0030064,Software - Aplicação,dcsp1-esx05,Validar slot antes da troca,open,Infra Baremetal
+CTASK040041,Change Task,CHG0030014,Software - Aplicação,dcrj2-san01,Validar slot antes da troca,closed_complete,Infra Baremetal
+CTASK040042,Change Task,CHG0030078,Banco de dados,brm-api-07,Executar backup pré-mudança,closed_complete,Sustentação Aplicações
+CTASK040043,Change Task,CHG0030044,Acesso e senha,dcrj2-esx07,Agendar janela com o cliente,open,Service Desk
+CTASK040044,Change Task,CHG0030072,Sistema operacional,brm-db-02,Testar serviço após a mudança,open,Service Desk
+CTASK040045,Change Task,CHG0030058,Hardware - Memória,dcrj2-esx08,Comunicar usuários afetados,closed_complete,Infra Baremetal
+CTASK040046,Change Task,CHG0030044,Acesso e senha,brm-api-07,Executar backup pré-mudança,work_in_progress,Infra Baremetal
+CTASK040047,Change Task,CHG0030006,Rede e conectividade,dcsp1-san02,Agendar janela com o cliente,open,Infra Baremetal
+CTASK040048,Change Task,CHG0030033,Banco de dados,dcrj2-esx14,Agendar janela com o cliente,closed_complete,Sustentação Aplicações
+CTASK040049,Change Task,CHG0030028,Software - Aplicação,dcrj2-esx14,Comunicar usuários afetados,work_in_progress,Infra Baremetal
+CTASK040050,Change Task,CHG0030054,Hardware - Memória,brm-api-07,Comunicar usuários afetados,closed_complete,Sustentação Aplicações
+CTASK040051,Change Task,CHG0030059,Armazenamento,brm-db-02,Testar serviço após a mudança,closed_complete,Sustentação Aplicações
+CTASK040052,Change Task,CHG0030001,Banco de dados,dcrj2-esx07,Testar serviço após a mudança,open,Sustentação Aplicações
+CTASK040053,Change Task,CHG0030066,Sistema operacional,dcrj2-esx11,Comunicar usuários afetados,closed_complete,Rede
+CTASK040054,Change Task,CHG0030014,Software - Aplicação,brm-api-07,Testar serviço após a mudança,work_in_progress,Sustentação Aplicações
+CTASK040055,Change Task,CHG0030054,Banco de dados,dcrj2-esx14,Executar backup pré-mudança,open,Service Desk
+CTASK040056,Change Task,CHG0030038,Software - Aplicação,dcrj2-esx11,Agendar janela com o cliente,open,Service Desk
+CTASK040057,Change Task,CHG0030090,Banco de dados,dcsp1-esx05,Comunicar usuários afetados,closed_complete,Rede
+CTASK040058,Change Task,CHG0030027,Banco de dados,dcsp1-esx03,Comunicar usuários afetados,work_in_progress,Rede
+CTASK040059,Change Task,CHG0030084,Rede e conectividade,brm-app-04,Testar serviço após a mudança,work_in_progress,Infra Baremetal
+CTASK040060,Change Task,CHG0030046,Banco de dados,dcsp1-san02,Testar serviço após a mudança,open,Service Desk
+CTASK040061,Change Task,CHG0030055,Sistema operacional,dcrj2-esx07,Testar serviço após a mudança,closed_complete,Infra Baremetal
+CTASK040062,Change Task,CHG0030049,Rede e conectividade,dcrj2-esx07,Comunicar usuários afetados,closed_complete,Rede
+CTASK040063,Change Task,CHG0030035,Sistema operacional,dcrj2-esx11,Executar backup pré-mudança,work_in_progress,Rede
+CTASK040064,Change Task,CHG0030008,Armazenamento,dcsp1-esx03,Agendar janela com o cliente,closed_complete,Service Desk
+CTASK040065,Change Task,CHG0030058,Hardware - Memória,brm-db-02,Comunicar usuários afetados,closed_complete,Sustentação Aplicações
+CTASK040066,Change Task,CHG0030031,Banco de dados,dcsp1-esx03,Comunicar usuários afetados,closed_complete,Sustentação Aplicações
+CTASK040067,Change Task,CHG0030050,Software - Aplicação,brm-api-07,Executar backup pré-mudança,closed_complete,Infra Baremetal
+CTASK040068,Change Task,CHG0030033,Rede e conectividade,brm-db-02,Conferir rollback,closed_complete,Service Desk
+CTASK040069,Change Task,CHG0030076,Banco de dados,brm-db-02,Agendar janela com o cliente,closed_complete,Service Desk
+CTASK040070,Change Task,CHG0030058,Rede e conectividade,brm-api-07,Validar slot antes da troca,closed_complete,Rede
+CTASK040071,Change Task,CHG0030066,Hardware - Memória,dcrj2-san01,Validar slot antes da troca,open,Service Desk
+CTASK040072,Change Task,CHG0030072,Acesso e senha,dcrj2-esx11,Agendar janela com o cliente,work_in_progress,Infra Baremetal
+CTASK040073,Change Task,CHG0030043,Software - Aplicação,dcrj2-esx11,Validar slot antes da troca,closed_complete,Service Desk
+CTASK040074,Change Task,CHG0030077,Hardware - Memória,brm-api-07,Testar serviço após a mudança,work_in_progress,Sustentação Aplicações
+CTASK040075,Change Task,CHG0030074,Banco de dados,dcsp1-esx05,Validar slot antes da troca,work_in_progress,Rede
+CTASK040076,Change Task,CHG0030024,Banco de dados,dcrj2-esx08,Testar serviço após a mudança,closed_complete,Sustentação Aplicações
+CTASK040077,Change Task,CHG0030070,Banco de dados,dcrj2-san01,Validar slot antes da troca,work_in_progress,Rede
+CTASK040078,Change Task,CHG0030028,Armazenamento,dcsp1-esx05,Executar backup pré-mudança,work_in_progress,Service Desk
+CTASK040079,Change Task,CHG0030028,Sistema operacional,brm-db-02,Testar serviço após a mudança,open,Infra Baremetal
+CTASK040080,Change Task,CHG0030015,Armazenamento,dcsp1-esx05,Conferir rollback,closed_complete,Rede
+CTASK040081,Change Task,CHG0030006,Armazenamento,dcsp1-esx05,Conferir rollback,closed_complete,Sustentação Aplicações
+CTASK040082,Change Task,CHG0030033,Banco de dados,dcsp1-esx03,Validar slot antes da troca,work_in_progress,Sustentação Aplicações
+CTASK040083,Change Task,CHG0030063,Hardware - Memória,dcsp1-esx03,Comunicar usuários afetados,closed_complete,Service Desk
+CTASK040084,Change Task,CHG0030066,Hardware - Memória,dcrj2-esx08,Agendar janela com o cliente,closed_complete,Infra Baremetal
+CTASK040085,Change Task,CHG0030027,Armazenamento,brm-api-07,Agendar janela com o cliente,open,Infra Baremetal
+CTASK040086,Change Task,CHG0030027,Banco de dados,dcrj2-san01,Comunicar usuários afetados,closed_complete,Rede
+CTASK040087,Change Task,CHG0030004,Software - Aplicação,dcsp1-esx05,Validar slot antes da troca,closed_complete,Infra Baremetal
+CTASK040088,Change Task,CHG0030007,Rede e conectividade,dcsp1-esx03,Testar serviço após a mudança,closed_complete,Rede
+CTASK040089,Change Task,CHG0030034,Software - Aplicação,dcrj2-san01,Conferir rollback,open,Sustentação Aplicações
+CTASK040090,Change Task,CHG0030041,Hardware - Memória,dcrj2-san01,Comunicar usuários afetados,closed_complete,Infra Baremetal
+CTASK040091,Change Task,CHG0030083,Armazenamento,brm-db-02,Validar slot antes da troca,closed_complete,Infra Baremetal
+CTASK040092,Change Task,CHG0030046,Banco de dados,dcrj2-esx08,Executar backup pré-mudança,work_in_progress,Infra Baremetal
+CTASK040093,Change Task,CHG0030037,Sistema operacional,dcsp1-san02,Conferir rollback,open,Infra Baremetal
+CTASK040094,Change Task,CHG0030061,Rede e conectividade,brm-app-04,Agendar janela com o cliente,closed_complete,Sustentação Aplicações
+CTASK040095,Change Task,CHG0030070,Acesso e senha,brm-api-07,Agendar janela com o cliente,work_in_progress,Service Desk
+CTASK040096,Change Task,CHG0030002,Banco de dados,brm-app-04,Agendar janela com o cliente,closed_complete,Infra Baremetal
+CTASK040097,Change Task,CHG0030001,Banco de dados,brm-db-02,Conferir rollback,closed_complete,Service Desk
+CTASK040098,Change Task,CHG0030027,Armazenamento,dcsp1-esx05,Agendar janela com o cliente,open,Rede
+CTASK040099,Change Task,CHG0030021,Rede e conectividade,dcrj2-esx14,Testar serviço após a mudança,work_in_progress,Rede
+CTASK040100,Change Task,CHG0030015,Rede e conectividade,brm-api-07,Testar serviço após a mudança,closed_complete,Sustentação Aplicações
+CTASK040101,Change Task,CHG0030083,Banco de dados,dcrj2-esx08,Executar backup pré-mudança,closed_complete,Service Desk
+CTASK040102,Change Task,CHG0030013,Rede e conectividade,brm-db-02,Conferir rollback,work_in_progress,Service Desk
+CTASK040103,Change Task,CHG0030017,Armazenamento,brm-api-07,Agendar janela com o cliente,closed_complete,Service Desk
+CTASK040104,Change Task,CHG0030080,Hardware - Memória,dcrj2-esx14,Executar backup pré-mudança,open,Sustentação Aplicações
+CTASK040105,Change Task,CHG0030043,Banco de dados,brm-api-07,Executar backup pré-mudança,closed_complete,Service Desk
+CTASK040106,Change Task,CHG0030041,Software - Aplicação,dcrj2-esx11,Validar slot antes da troca,work_in_progress,Rede
+CTASK040107,Change Task,CHG0030029,Armazenamento,brm-api-07,Conferir rollback,work_in_progress,Service Desk
+CTASK040108,Change Task,CHG0030018,Armazenamento,dcsp1-esx05,Conferir rollback,open,Sustentação Aplicações
+CTASK040109,Change Task,CHG0030046,Sistema operacional,dcsp1-esx03,Conferir rollback,closed_complete,Rede
+CTASK040110,Change Task,CHG0030083,Banco de dados,dcrj2-esx08,Executar backup pré-mudança,closed_complete,Rede
+CTASK040111,Change Task,CHG0030034,Armazenamento,brm-api-07,Validar slot antes da troca,closed_complete,Infra Baremetal
+CTASK040112,Change Task,CHG0030065,Armazenamento,dcrj2-esx07,Testar serviço após a mudança,open,Rede
+CTASK040113,Change Task,CHG0030005,Banco de dados,dcsp1-esx03,Testar serviço após a mudança,open,Rede
+CTASK040114,Change Task,CHG0030047,Software - Aplicação,dcrj2-esx14,Testar serviço após a mudança,work_in_progress,Rede
+CTASK040115,Change Task,CHG0030060,Banco de dados,brm-app-04,Validar slot antes da troca,open,Service Desk
+CTASK040116,Change Task,CHG0030065,Hardware - Memória,brm-api-07,Agendar janela com o cliente,closed_complete,Rede
+CTASK040117,Change Task,CHG0030058,Rede e conectividade,dcrj2-esx11,Testar serviço após a mudança,closed_complete,Sustentação Aplicações
+CTASK040118,Change Task,CHG0030046,Hardware - Memória,dcrj2-esx14,Conferir rollback,closed_complete,Infra Baremetal
+CTASK040119,Change Task,CHG0030034,Acesso e senha,dcrj2-esx14,Validar slot antes da troca,closed_complete,Service Desk
+CTASK040120,Change Task,CHG0030050,Software - Aplicação,dcsp1-san02,Validar slot antes da troca,closed_complete,Service Desk
+CTASK040121,Change Task,CHG0030014,Armazenamento,brm-app-04,Comunicar usuários afetados,work_in_progress,Service Desk
+CTASK040122,Change Task,CHG0030075,Banco de dados,brm-db-02,Agendar janela com o cliente,open,Sustentação Aplicações
+CTASK040123,Change Task,CHG0030047,Banco de dados,brm-api-07,Validar slot antes da troca,work_in_progress,Sustentação Aplicações
+CTASK040124,Change Task,CHG0030029,Banco de dados,dcrj2-san01,Executar backup pré-mudança,work_in_progress,Sustentação Aplicações
+CTASK040125,Change Task,CHG0030062,Banco de dados,dcrj2-esx07,Testar serviço após a mudança,closed_complete,Sustentação Aplicações
+CTASK040126,Change Task,CHG0030022,Rede e conectividade,dcrj2-esx08,Testar serviço após a mudança,work_in_progress,Rede
+CTASK040127,Change Task,CHG0030020,Rede e conectividade,dcrj2-esx11,Executar backup pré-mudança,closed_complete,Rede
+CTASK040128,Change Task,CHG0030054,Sistema operacional,dcsp1-esx05,Comunicar usuários afetados,closed_complete,Sustentação Aplicações
+CTASK040129,Change Task,CHG0030087,Software - Aplicação,dcsp1-san02,Agendar janela com o cliente,closed_complete,Sustentação Aplicações
+CTASK040130,Change Task,CHG0030003,Rede e conectividade,dcrj2-esx07,Agendar janela com o cliente,closed_complete,Rede
+CTASK040131,Change Task,CHG0030081,Banco de dados,dcrj2-esx07,Testar serviço após a mudança,closed_complete,Infra Baremetal
+CTASK040132,Change Task,CHG0030022,Acesso e senha,dcrj2-esx11,Testar serviço após a mudança,open,Infra Baremetal
+CTASK040133,Change Task,CHG0030085,Sistema operacional,dcsp1-esx03,Validar slot antes da troca,closed_complete,Sustentação Aplicações
+CTASK040134,Change Task,CHG0030078,Software - Aplicação,dcsp1-san02,Agendar janela com o cliente,closed_complete,Sustentação Aplicações
+CTASK040135,Change Task,CHG0030077,Rede e conectividade,brm-db-02,Agendar janela com o cliente,work_in_progress,Rede
+CTASK040136,Change Task,CHG0030088,Acesso e senha,dcsp1-san02,Testar serviço após a mudança,closed_complete,Rede
+CTASK040137,Change Task,CHG0030049,Software - Aplicação,dcrj2-esx11,Validar slot antes da troca,closed_complete,Rede
+CTASK040138,Change Task,CHG0030067,Sistema operacional,brm-app-04,Comunicar usuários afetados,open,Rede
+CTASK040139,Change Task,CHG0030078,Hardware - Memória,dcrj2-esx11,Conferir rollback,closed_complete,Infra Baremetal
+CTASK040140,Change Task,CHG0030012,Software - Aplicação,brm-api-07,Agendar janela com o cliente,closed_complete,Sustentação Aplicações
+CTASK040141,Change Task,CHG0030067,Software - Aplicação,dcsp1-esx05,Validar slot antes da troca,open,Rede
+CTASK040142,Change Task,CHG0030062,Sistema operacional,dcrj2-san01,Executar backup pré-mudança,closed_complete,Sustentação Aplicações
+CTASK040143,Change Task,CHG0030018,Acesso e senha,dcsp1-san02,Agendar janela com o cliente,closed_complete,Service Desk
+CTASK040144,Change Task,CHG0030077,Banco de dados,dcrj2-san01,Executar backup pré-mudança,closed_complete,Infra Baremetal
+CTASK040145,Change Task,CHG0030001,Banco de dados,brm-app-04,Validar slot antes da troca,closed_complete,Sustentação Aplicações
+CTASK040146,Change Task,CHG0030084,Rede e conectividade,dcsp1-esx05,Conferir rollback,work_in_progress,Infra Baremetal
+CTASK040147,Change Task,CHG0030020,Software - Aplicação,brm-api-07,Testar serviço após a mudança,work_in_progress,Service Desk
+CTASK040148,Change Task,CHG0030069,Software - Aplicação,brm-db-02,Executar backup pré-mudança,work_in_progress,Sustentação Aplicações
+CTASK040149,Change Task,CHG0030027,Software - Aplicação,brm-app-04,Testar serviço após a mudança,open,Rede
+CTASK040150,Change Task,CHG0030048,Banco de dados,brm-app-04,Conferir rollback,work_in_progress,Service Desk
+CTASK040151,Change Task,CHG0030074,Acesso e senha,dcrj2-san01,Comunicar usuários afetados,closed_complete,Infra Baremetal
+CTASK040152,Change Task,CHG0030030,Software - Aplicação,dcrj2-esx11,Validar slot antes da troca,closed_complete,Sustentação Aplicações
+CTASK040153,Change Task,CHG0030044,Sistema operacional,brm-app-04,Testar serviço após a mudança,closed_complete,Rede
+CTASK040154,Change Task,CHG0030050,Armazenamento,dcrj2-esx07,Validar slot antes da troca,closed_complete,Sustentação Aplicações
+CTASK040155,Change Task,CHG0030077,Software - Aplicação,dcrj2-esx08,Validar slot antes da troca,work_in_progress,Rede
+CTASK040156,Change Task,CHG0030048,Hardware - Memória,brm-db-02,Validar slot antes da troca,open,Sustentação Aplicações
+CTASK040157,Change Task,CHG0030079,Armazenamento,brm-app-04,Executar backup pré-mudança,closed_complete,Rede
+CTASK040158,Change Task,CHG0030082,Software - Aplicação,dcsp1-san02,Validar slot antes da troca,closed_complete,Service Desk
+CTASK040159,Change Task,CHG0030025,Hardware - Memória,brm-db-02,Testar serviço após a mudança,closed_complete,Rede
+CTASK040160,Change Task,CHG0030087,Hardware - Memória,dcsp1-esx05,Agendar janela com o cliente,closed_complete,Rede

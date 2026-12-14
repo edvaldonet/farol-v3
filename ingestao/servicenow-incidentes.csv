@@ -1,0 +1,321 @@
+﻿number,type,category,cmdb_ci,made_sla,short_description,opened_at,state,priority,assignment_group
+INC10001,Incident,Acesso e senha,brm-db-02,true,Usuário sem acesso ao sistema de crédito,2026-10-13,in_progress,1,Service Desk
+INC10002,Incident,Armazenamento,dcsp1-san02,true,Job de conciliação travado,2026-10-21,resolved,1,Infra Baremetal
+INC10003,Incident,Acesso e senha,dcrj2-esx14,true,Switch com porta em erro,2026-09-13,resolved,4,Infra Baremetal
+INC10004,Incident,Armazenamento,dcsp1-esx03,true,Falha de memória ECC no host,2026-08-27,resolved,1,Service Desk
+INC10005,Incident,Acesso e senha,dcrj2-san01,true,Job de conciliação travado,2026-08-24,resolved,4,Rede
+INC10006,Incident,Banco de dados,dcrj2-san01,true,Latência alta na API de pagamentos,2026-09-05,resolved,2,Sustentação Aplicações
+INC10007,Incident,Software - Aplicação,brm-api-07,true,Link redundante caiu no DC-RJ2,2026-10-17,resolved,3,Infra Baremetal
+INC10008,Incident,Banco de dados,dcrj2-esx11,true,Switch com porta em erro,2026-10-05,resolved,3,Service Desk
+INC10009,Incident,Software - Aplicação,dcsp1-esx03,true,Usuário sem acesso ao sistema de crédito,2026-10-12,resolved,4,Sustentação Aplicações
+INC10010,Incident,Banco de dados,dcsp1-esx05,true,Disco acima de 90% no banco de pedidos,2026-08-23,resolved,3,Infra Baremetal
+INC10011,Incident,Banco de dados,brm-api-07,true,Host sem resposta após atualização,2026-10-05,resolved,1,Sustentação Aplicações
+INC10012,Incident,Rede e conectividade,brm-db-02,true,Sessão derrubando em lote no internet banking,2026-09-29,resolved,2,Rede
+INC10013,Incident,Sistema operacional,brm-api-07,true,Switch com porta em erro,2026-10-19,resolved,2,Infra Baremetal
+INC10014,Incident,Software - Aplicação,dcrj2-esx07,true,Sessão derrubando em lote no internet banking,2026-08-24,resolved,2,Infra Baremetal
+INC10015,Incident,Software - Aplicação,dcrj2-esx11,true,Backup noturno não concluiu,2026-09-22,resolved,3,Service Desk
+INC10016,Incident,Sistema operacional,dcsp1-san02,false,Reinício inesperado do serviço de autenticação,2026-09-07,resolved,3,Service Desk
+INC10017,Incident,Rede e conectividade,dcrj2-esx14,true,Latência alta na API de pagamentos,2026-08-27,resolved,4,Service Desk
+INC10018,Incident,Hardware - Memória,dcsp1-esx03,true,Disco acima de 90% no banco de pedidos,2026-09-01,in_progress,4,Service Desk
+INC10019,Incident,Sistema operacional,brm-api-07,false,Disco acima de 90% no banco de pedidos,2026-09-26,resolved,1,Rede
+INC10020,Incident,Banco de dados,dcsp1-esx05,false,Fila de boletos acumulando,2026-10-01,resolved,2,Infra Baremetal
+INC10021,Incident,Armazenamento,dcrj2-san01,true,Usuário sem acesso ao sistema de crédito,2026-10-12,resolved,1,Infra Baremetal
+INC10022,Incident,Hardware - Memória,dcrj2-esx14,true,Latência alta na API de pagamentos,2026-09-24,resolved,2,Sustentação Aplicações
+INC10023,Incident,Armazenamento,brm-app-04,true,Switch com porta em erro,2026-10-06,resolved,2,Sustentação Aplicações
+INC10024,Incident,Banco de dados,dcrj2-san01,false,Certificado expirado no gateway,2026-09-02,resolved,3,Infra Baremetal
+INC10025,Incident,Software - Aplicação,dcrj2-esx14,true,Certificado expirado no gateway,2026-09-20,resolved,1,Service Desk
+INC10026,Incident,Hardware - Memória,dcrj2-san01,true,Job de conciliação travado,2026-10-25,resolved,1,Sustentação Aplicações
+INC10027,Incident,Armazenamento,brm-api-07,true,Link redundante caiu no DC-RJ2,2026-08-30,resolved,1,Infra Baremetal
+INC10028,Incident,Sistema operacional,brm-db-02,true,Falha de memória ECC no host,2026-09-20,resolved,2,Rede
+INC10029,Incident,Rede e conectividade,brm-db-02,true,Sessão derrubando em lote no internet banking,2026-09-08,resolved,2,Rede
+INC10030,Incident,Rede e conectividade,dcrj2-esx08,true,Sessão derrubando em lote no internet banking,2026-10-19,resolved,1,Rede
+INC10031,Incident,Sistema operacional,dcrj2-esx14,true,Sessão derrubando em lote no internet banking,2026-08-25,resolved,1,Rede
+INC10032,Incident,Armazenamento,dcrj2-san01,true,Falha de memória ECC no host,2026-09-17,resolved,1,Sustentação Aplicações
+INC10033,Incident,Banco de dados,brm-db-02,true,Job de conciliação travado,2026-10-13,resolved,2,Infra Baremetal
+INC10034,Incident,Armazenamento,dcrj2-esx07,true,Certificado expirado no gateway,2026-10-19,resolved,4,Sustentação Aplicações
+INC10035,Incident,Software - Aplicação,dcsp1-san02,true,Latência alta na API de pagamentos,2026-10-11,in_progress,1,Service Desk
+INC10036,Incident,Rede e conectividade,dcsp1-esx03,true,Latência alta na API de pagamentos,2026-10-17,resolved,3,Sustentação Aplicações
+INC10037,Incident,Software - Aplicação,brm-app-04,true,Usuário sem acesso ao sistema de crédito,2026-10-23,resolved,1,Infra Baremetal
+INC10038,Incident,Rede e conectividade,dcrj2-san01,true,Erro 500 no extrato,2026-10-26,resolved,2,Sustentação Aplicações
+INC10039,Incident,Software - Aplicação,dcrj2-san01,true,Certificado expirado no gateway,2026-09-30,resolved,3,Sustentação Aplicações
+INC10040,Incident,Acesso e senha,dcrj2-esx11,true,Usuário sem acesso ao sistema de crédito,2026-09-27,resolved,4,Infra Baremetal
+INC10041,Incident,Hardware - Memória,dcrj2-san01,true,Latência alta na API de pagamentos,2026-09-02,resolved,3,Rede
+INC10042,Incident,Banco de dados,brm-app-04,true,Fila de boletos acumulando,2026-10-15,resolved,1,Sustentação Aplicações
+INC10043,Incident,Sistema operacional,dcrj2-san01,true,Switch com porta em erro,2026-09-30,resolved,1,Service Desk
+INC10044,Incident,Hardware - Memória,brm-db-02,true,Job de conciliação travado,2026-10-19,resolved,2,Sustentação Aplicações
+INC10045,Incident,Acesso e senha,brm-app-04,true,Latência alta na API de pagamentos,2026-09-16,resolved,3,Rede
+INC10046,Incident,Sistema operacional,brm-db-02,true,Timeout na integração com o core,2026-10-14,resolved,1,Service Desk
+INC10047,Incident,Armazenamento,dcsp1-esx03,false,Usuário sem acesso ao sistema de crédito,2026-08-22,resolved,3,Infra Baremetal
+INC10048,Incident,Banco de dados,brm-api-07,true,Falha de memória ECC no host,2026-09-16,resolved,2,Infra Baremetal
+INC10049,Incident,Rede e conectividade,dcrj2-san01,true,Timeout na integração com o core,2026-08-31,resolved,3,Rede
+INC10050,Incident,Acesso e senha,brm-db-02,true,Backup noturno não concluiu,2026-09-21,resolved,1,Rede
+INC10051,Incident,Hardware - Memória,brm-api-07,true,Fila de boletos acumulando,2026-09-15,resolved,4,Sustentação Aplicações
+INC10052,Incident,Software - Aplicação,dcsp1-esx03,true,Certificado expirado no gateway,2026-10-10,in_progress,1,Service Desk
+INC10053,Incident,Armazenamento,brm-api-07,true,Usuário sem acesso ao sistema de crédito,2026-10-02,resolved,3,Infra Baremetal
+INC10054,Incident,Hardware - Memória,dcrj2-esx07,true,Fila de boletos acumulando,2026-09-09,resolved,2,Rede
+INC10055,Incident,Hardware - Memória,dcrj2-esx07,true,Job de conciliação travado,2026-09-21,resolved,4,Rede
+INC10056,Incident,Armazenamento,dcrj2-esx14,true,Timeout na integração com o core,2026-09-09,resolved,3,Infra Baremetal
+INC10057,Incident,Hardware - Memória,dcrj2-san01,true,Backup noturno não concluiu,2026-10-14,resolved,1,Service Desk
+INC10058,Incident,Software - Aplicação,brm-api-07,true,Fila de boletos acumulando,2026-10-21,resolved,1,Sustentação Aplicações
+INC10059,Incident,Sistema operacional,brm-db-02,true,Falha de memória ECC no host,2026-08-25,resolved,3,Infra Baremetal
+INC10060,Incident,Rede e conectividade,dcrj2-san01,true,Latência alta na API de pagamentos,2026-10-14,resolved,1,Sustentação Aplicações
+INC10061,Incident,Rede e conectividade,dcsp1-esx05,true,Job de conciliação travado,2026-09-28,resolved,1,Infra Baremetal
+INC10062,Incident,Sistema operacional,dcsp1-esx05,true,Link redundante caiu no DC-RJ2,2026-10-23,resolved,2,Rede
+INC10063,Incident,Rede e conectividade,dcrj2-esx11,true,Usuário sem acesso ao sistema de crédito,2026-08-22,resolved,1,Rede
+INC10064,Incident,Banco de dados,brm-db-02,true,Sessão derrubando em lote no internet banking,2026-10-08,resolved,3,Service Desk
+INC10065,Incident,Software - Aplicação,dcsp1-san02,true,Latência alta na API de pagamentos,2026-09-10,resolved,3,Infra Baremetal
+INC10066,Incident,Acesso e senha,dcsp1-san02,true,Latência alta na API de pagamentos,2026-09-25,resolved,1,Service Desk
+INC10067,Incident,Sistema operacional,dcrj2-esx08,true,Switch com porta em erro,2026-09-18,resolved,4,Sustentação Aplicações
+INC10068,Incident,Armazenamento,dcrj2-esx07,true,Sessão derrubando em lote no internet banking,2026-10-23,resolved,2,Service Desk
+INC10069,Incident,Rede e conectividade,dcrj2-esx07,true,Timeout na integração com o core,2026-10-22,in_progress,3,Infra Baremetal
+INC10070,Incident,Hardware - Memória,dcrj2-esx14,true,Falha de memória ECC no host,2026-10-25,resolved,4,Rede
+INC10071,Incident,Acesso e senha,dcrj2-san01,true,Reinício inesperado do serviço de autenticação,2026-09-22,resolved,3,Infra Baremetal
+INC10072,Incident,Hardware - Memória,brm-app-04,true,Job de conciliação travado,2026-09-18,resolved,3,Service Desk
+INC10073,Incident,Acesso e senha,dcrj2-esx08,true,Falha de memória ECC no host,2026-10-28,resolved,2,Service Desk
+INC10074,Incident,Armazenamento,dcrj2-san01,true,Backup noturno não concluiu,2026-09-27,resolved,1,Service Desk
+INC10075,Incident,Sistema operacional,dcsp1-esx05,true,Switch com porta em erro,2026-10-21,resolved,1,Sustentação Aplicações
+INC10076,Incident,Acesso e senha,dcsp1-esx03,true,Host sem resposta após atualização,2026-10-20,resolved,2,Service Desk
+INC10077,Incident,Rede e conectividade,dcrj2-esx11,true,Link redundante caiu no DC-RJ2,2026-10-04,resolved,1,Infra Baremetal
+INC10078,Incident,Rede e conectividade,brm-db-02,true,Fila de boletos acumulando,2026-09-29,resolved,2,Rede
+INC10079,Incident,Rede e conectividade,dcsp1-san02,true,Reinício inesperado do serviço de autenticação,2026-10-27,resolved,3,Rede
+INC10080,Incident,Sistema operacional,dcsp1-san02,true,Usuário sem acesso ao sistema de crédito,2026-10-10,resolved,2,Service Desk
+INC10081,Incident,Acesso e senha,brm-api-07,false,Link redundante caiu no DC-RJ2,2026-10-14,resolved,4,Sustentação Aplicações
+INC10082,Incident,Banco de dados,brm-app-04,true,Disco acima de 90% no banco de pedidos,2026-09-29,resolved,2,Rede
+INC10083,Incident,Acesso e senha,dcrj2-esx07,true,Erro 500 no extrato,2026-10-17,resolved,3,Infra Baremetal
+INC10084,Incident,Acesso e senha,dcrj2-esx08,true,Latência alta na API de pagamentos,2026-10-28,resolved,3,Sustentação Aplicações
+INC10085,Incident,Software - Aplicação,dcrj2-esx08,false,Erro 500 no extrato,2026-10-17,resolved,2,Sustentação Aplicações
+INC10086,Incident,Hardware - Memória,dcrj2-san01,true,Disco acima de 90% no banco de pedidos,2026-09-17,in_progress,2,Sustentação Aplicações
+INC10087,Incident,Hardware - Memória,dcsp1-esx05,false,Link redundante caiu no DC-RJ2,2026-08-25,resolved,3,Rede
+INC10088,Incident,Sistema operacional,dcsp1-san02,true,Usuário sem acesso ao sistema de crédito,2026-09-03,resolved,2,Sustentação Aplicações
+INC10089,Incident,Hardware - Memória,dcrj2-esx07,true,Host sem resposta após atualização,2026-10-10,resolved,2,Sustentação Aplicações
+INC10090,Incident,Rede e conectividade,dcsp1-esx03,true,Usuário sem acesso ao sistema de crédito,2026-09-01,resolved,2,Sustentação Aplicações
+INC10091,Incident,Hardware - Memória,dcsp1-san02,true,Latência alta na API de pagamentos,2026-10-22,resolved,1,Rede
+INC10092,Incident,Hardware - Memória,brm-db-02,true,Disco acima de 90% no banco de pedidos,2026-09-07,resolved,4,Rede
+INC10093,Incident,Hardware - Memória,brm-app-04,true,Job de conciliação travado,2026-08-28,resolved,1,Sustentação Aplicações
+INC10094,Incident,Software - Aplicação,dcsp1-esx05,true,Switch com porta em erro,2026-10-01,resolved,1,Service Desk
+INC10095,Incident,Armazenamento,brm-api-07,true,Link redundante caiu no DC-RJ2,2026-08-25,resolved,3,Rede
+INC10096,Incident,Acesso e senha,brm-api-07,true,Timeout na integração com o core,2026-08-25,resolved,4,Sustentação Aplicações
+INC10097,Incident,Hardware - Memória,dcsp1-san02,true,Falha de memória ECC no host,2026-09-15,resolved,2,Infra Baremetal
+INC10098,Incident,Acesso e senha,brm-app-04,true,Job de conciliação travado,2026-09-03,resolved,4,Service Desk
+INC10099,Incident,Rede e conectividade,dcsp1-esx03,true,Switch com porta em erro,2026-09-01,resolved,1,Service Desk
+INC10100,Incident,Acesso e senha,dcrj2-san01,true,Sessão derrubando em lote no internet banking,2026-09-18,resolved,4,Sustentação Aplicações
+INC10101,Incident,Armazenamento,dcsp1-san02,true,Certificado expirado no gateway,2026-09-19,resolved,3,Infra Baremetal
+INC10102,Incident,Banco de dados,dcrj2-esx11,true,Disco acima de 90% no banco de pedidos,2026-10-02,resolved,3,Infra Baremetal
+INC10103,Incident,Acesso e senha,dcsp1-esx03,true,Switch com porta em erro,2026-08-25,in_progress,4,Rede
+INC10104,Incident,Hardware - Memória,dcsp1-esx05,true,Certificado expirado no gateway,2026-10-06,resolved,4,Service Desk
+INC10105,Incident,Armazenamento,dcrj2-san01,true,Switch com porta em erro,2026-08-21,resolved,2,Infra Baremetal
+INC10106,Incident,Armazenamento,dcsp1-san02,true,Fila de boletos acumulando,2026-09-16,resolved,1,Rede
+INC10107,Incident,Banco de dados,dcrj2-esx07,true,Disco acima de 90% no banco de pedidos,2026-09-22,resolved,4,Service Desk
+INC10108,Incident,Hardware - Memória,brm-db-02,true,Sessão derrubando em lote no internet banking,2026-09-24,resolved,3,Sustentação Aplicações
+INC10109,Incident,Rede e conectividade,dcrj2-esx08,true,Usuário sem acesso ao sistema de crédito,2026-09-27,resolved,2,Sustentação Aplicações
+INC10110,Incident,Banco de dados,dcrj2-esx08,true,Reinício inesperado do serviço de autenticação,2026-10-21,resolved,3,Sustentação Aplicações
+INC10111,Incident,Armazenamento,dcsp1-san02,true,Usuário sem acesso ao sistema de crédito,2026-09-12,resolved,2,Infra Baremetal
+INC10112,Incident,Armazenamento,dcsp1-san02,false,Reinício inesperado do serviço de autenticação,2026-10-03,resolved,3,Service Desk
+INC10113,Incident,Acesso e senha,dcsp1-esx03,true,Timeout na integração com o core,2026-08-28,resolved,2,Service Desk
+INC10114,Incident,Rede e conectividade,dcrj2-esx11,true,Latência alta na API de pagamentos,2026-10-18,resolved,4,Infra Baremetal
+INC10115,Incident,Acesso e senha,dcsp1-san02,true,Fila de boletos acumulando,2026-09-25,resolved,2,Infra Baremetal
+INC10116,Incident,Armazenamento,dcsp1-san02,true,Disco acima de 90% no banco de pedidos,2026-08-24,resolved,4,Infra Baremetal
+INC10117,Incident,Hardware - Memória,dcsp1-san02,true,Switch com porta em erro,2026-09-08,resolved,3,Rede
+INC10118,Incident,Rede e conectividade,dcrj2-esx11,true,Fila de boletos acumulando,2026-10-25,resolved,1,Infra Baremetal
+INC10119,Incident,Rede e conectividade,dcrj2-esx11,true,Usuário sem acesso ao sistema de crédito,2026-10-17,resolved,2,Service Desk
+INC10120,Incident,Hardware - Memória,dcsp1-esx03,true,Erro 500 no extrato,2026-10-19,in_progress,3,Rede
+INC10121,Incident,Hardware - Memória,brm-app-04,true,Timeout na integração com o core,2026-09-26,resolved,2,Rede
+INC10122,Incident,Banco de dados,dcsp1-esx05,true,Reinício inesperado do serviço de autenticação,2026-10-26,resolved,1,Infra Baremetal
+INC10123,Incident,Sistema operacional,brm-db-02,true,Switch com porta em erro,2026-08-20,resolved,2,Sustentação Aplicações
+INC10124,Incident,Software - Aplicação,brm-api-07,true,Host sem resposta após atualização,2026-10-25,resolved,3,Sustentação Aplicações
+INC10125,Incident,Armazenamento,dcrj2-san01,true,Sessão derrubando em lote no internet banking,2026-09-15,resolved,1,Infra Baremetal
+INC10126,Incident,Software - Aplicação,dcsp1-san02,true,Disco acima de 90% no banco de pedidos,2026-09-10,resolved,2,Service Desk
+INC10127,Incident,Acesso e senha,dcrj2-san01,true,Erro 500 no extrato,2026-09-28,resolved,3,Infra Baremetal
+INC10128,Incident,Hardware - Memória,dcsp1-esx03,true,Certificado expirado no gateway,2026-09-20,resolved,2,Infra Baremetal
+INC10129,Incident,Sistema operacional,brm-db-02,true,Disco acima de 90% no banco de pedidos,2026-08-24,resolved,2,Service Desk
+INC10130,Incident,Rede e conectividade,dcrj2-esx11,true,Job de conciliação travado,2026-10-26,resolved,4,Sustentação Aplicações
+INC10131,Incident,Hardware - Memória,dcrj2-san01,true,Host sem resposta após atualização,2026-09-24,resolved,2,Rede
+INC10132,Incident,Hardware - Memória,dcsp1-esx03,true,Host sem resposta após atualização,2026-10-20,resolved,4,Service Desk
+INC10133,Incident,Hardware - Memória,dcrj2-san01,true,Erro 500 no extrato,2026-10-15,resolved,3,Service Desk
+INC10134,Incident,Software - Aplicação,dcrj2-esx07,true,Host sem resposta após atualização,2026-10-06,resolved,2,Service Desk
+INC10135,Incident,Software - Aplicação,brm-app-04,true,Latência alta na API de pagamentos,2026-10-19,resolved,3,Infra Baremetal
+INC10136,Incident,Acesso e senha,dcsp1-esx05,true,Disco acima de 90% no banco de pedidos,2026-09-04,resolved,3,Rede
+INC10137,Incident,Software - Aplicação,brm-app-04,true,Timeout na integração com o core,2026-09-12,in_progress,1,Rede
+INC10138,Incident,Banco de dados,dcsp1-san02,true,Certificado expirado no gateway,2026-09-29,resolved,2,Service Desk
+INC10139,Incident,Software - Aplicação,brm-db-02,true,Falha de memória ECC no host,2026-10-20,resolved,3,Service Desk
+INC10140,Incident,Banco de dados,dcsp1-san02,true,Timeout na integração com o core,2026-10-28,resolved,3,Sustentação Aplicações
+INC10141,Incident,Armazenamento,dcrj2-esx08,false,Job de conciliação travado,2026-08-25,resolved,3,Infra Baremetal
+INC10142,Incident,Armazenamento,brm-db-02,true,Usuário sem acesso ao sistema de crédito,2026-10-22,resolved,1,Sustentação Aplicações
+INC10143,Incident,Armazenamento,brm-db-02,true,Switch com porta em erro,2026-09-11,resolved,4,Rede
+INC10144,Incident,Armazenamento,dcrj2-esx08,true,Fila de boletos acumulando,2026-09-03,resolved,4,Service Desk
+INC10145,Incident,Armazenamento,dcrj2-esx14,true,Disco acima de 90% no banco de pedidos,2026-10-03,resolved,4,Infra Baremetal
+INC10146,Incident,Banco de dados,dcsp1-esx05,false,Link redundante caiu no DC-RJ2,2026-09-11,resolved,4,Sustentação Aplicações
+INC10147,Incident,Banco de dados,dcsp1-esx05,true,Certificado expirado no gateway,2026-09-19,resolved,3,Sustentação Aplicações
+INC10148,Incident,Banco de dados,dcsp1-esx03,true,Usuário sem acesso ao sistema de crédito,2026-09-06,resolved,3,Service Desk
+INC10149,Incident,Software - Aplicação,dcsp1-esx05,true,Backup noturno não concluiu,2026-09-14,resolved,3,Service Desk
+INC10150,Incident,Banco de dados,dcrj2-san01,true,Switch com porta em erro,2026-08-29,resolved,4,Service Desk
+INC10151,Incident,Acesso e senha,dcrj2-esx08,true,Host sem resposta após atualização,2026-09-07,resolved,4,Service Desk
+INC10152,Incident,Sistema operacional,brm-app-04,true,Link redundante caiu no DC-RJ2,2026-10-04,resolved,3,Rede
+INC10153,Incident,Banco de dados,dcrj2-esx14,true,Backup noturno não concluiu,2026-08-29,resolved,2,Rede
+INC10154,Incident,Acesso e senha,dcsp1-san02,true,Disco acima de 90% no banco de pedidos,2026-08-21,in_progress,2,Infra Baremetal
+INC10155,Incident,Armazenamento,dcsp1-san02,true,Disco acima de 90% no banco de pedidos,2026-10-17,resolved,2,Service Desk
+INC10156,Incident,Hardware - Memória,dcrj2-esx08,true,Switch com porta em erro,2026-09-21,resolved,2,Infra Baremetal
+INC10157,Incident,Sistema operacional,dcrj2-esx11,false,Reinício inesperado do serviço de autenticação,2026-09-09,resolved,1,Sustentação Aplicações
+INC10158,Incident,Armazenamento,dcsp1-esx03,true,Reinício inesperado do serviço de autenticação,2026-10-03,resolved,1,Service Desk
+INC10159,Incident,Acesso e senha,dcsp1-esx03,true,Latência alta na API de pagamentos,2026-10-24,resolved,4,Rede
+INC10160,Incident,Rede e conectividade,dcrj2-esx08,true,Usuário sem acesso ao sistema de crédito,2026-10-22,resolved,4,Service Desk
+INC10161,Incident,Acesso e senha,dcsp1-esx03,true,Backup noturno não concluiu,2026-09-03,resolved,2,Rede
+INC10162,Incident,Software - Aplicação,dcrj2-san01,true,Switch com porta em erro,2026-10-28,resolved,1,Sustentação Aplicações
+INC10163,Incident,Software - Aplicação,dcsp1-esx05,false,Falha de memória ECC no host,2026-08-22,resolved,1,Service Desk
+INC10164,Incident,Sistema operacional,dcsp1-esx03,false,Certificado expirado no gateway,2026-10-04,resolved,3,Infra Baremetal
+INC10165,Incident,Armazenamento,dcrj2-esx14,true,Job de conciliação travado,2026-09-27,resolved,1,Sustentação Aplicações
+INC10166,Incident,Armazenamento,brm-app-04,false,Disco acima de 90% no banco de pedidos,2026-09-19,resolved,3,Infra Baremetal
+INC10167,Incident,Rede e conectividade,dcrj2-esx14,false,Fila de boletos acumulando,2026-09-22,resolved,4,Rede
+INC10168,Incident,Acesso e senha,dcrj2-san01,true,Fila de boletos acumulando,2026-10-12,resolved,4,Rede
+INC10169,Incident,Banco de dados,dcrj2-esx08,true,Sessão derrubando em lote no internet banking,2026-09-13,resolved,3,Infra Baremetal
+INC10170,Incident,Sistema operacional,brm-app-04,true,Host sem resposta após atualização,2026-10-16,resolved,2,Rede
+INC10171,Incident,Banco de dados,dcsp1-san02,true,Erro 500 no extrato,2026-09-08,in_progress,2,Sustentação Aplicações
+INC10172,Incident,Sistema operacional,dcrj2-esx07,true,Certificado expirado no gateway,2026-08-28,resolved,4,Sustentação Aplicações
+INC10173,Incident,Software - Aplicação,brm-api-07,true,Timeout na integração com o core,2026-10-15,resolved,1,Sustentação Aplicações
+INC10174,Incident,Armazenamento,dcrj2-esx14,true,Host sem resposta após atualização,2026-09-30,resolved,1,Sustentação Aplicações
+INC10175,Incident,Banco de dados,dcrj2-esx07,false,Latência alta na API de pagamentos,2026-09-28,resolved,1,Sustentação Aplicações
+INC10176,Incident,Rede e conectividade,dcrj2-esx11,true,Disco acima de 90% no banco de pedidos,2026-08-24,resolved,4,Service Desk
+INC10177,Incident,Software - Aplicação,dcrj2-san01,true,Erro 500 no extrato,2026-10-08,resolved,2,Service Desk
+INC10178,Incident,Software - Aplicação,brm-app-04,true,Timeout na integração com o core,2026-08-22,resolved,2,Infra Baremetal
+INC10179,Incident,Armazenamento,brm-app-04,true,Certificado expirado no gateway,2026-08-24,resolved,4,Rede
+INC10180,Incident,Rede e conectividade,dcsp1-esx03,true,Job de conciliação travado,2026-09-10,resolved,1,Infra Baremetal
+INC10181,Incident,Hardware - Memória,dcrj2-esx14,true,Sessão derrubando em lote no internet banking,2026-10-10,resolved,1,Infra Baremetal
+INC10182,Incident,Armazenamento,dcrj2-esx07,true,Switch com porta em erro,2026-10-10,resolved,1,Sustentação Aplicações
+INC10183,Incident,Rede e conectividade,dcrj2-esx07,true,Timeout na integração com o core,2026-10-04,resolved,3,Rede
+INC10184,Incident,Banco de dados,brm-api-07,true,Fila de boletos acumulando,2026-10-20,resolved,2,Service Desk
+INC10185,Incident,Rede e conectividade,dcrj2-san01,true,Timeout na integração com o core,2026-09-13,resolved,1,Rede
+INC10186,Incident,Hardware - Memória,dcsp1-esx05,false,Certificado expirado no gateway,2026-10-09,resolved,4,Service Desk
+INC10187,Incident,Acesso e senha,dcrj2-san01,true,Falha de memória ECC no host,2026-10-07,resolved,4,Rede
+INC10188,Incident,Armazenamento,dcrj2-esx11,true,Erro 500 no extrato,2026-09-07,in_progress,1,Sustentação Aplicações
+INC10189,Incident,Rede e conectividade,dcrj2-san01,true,Timeout na integração com o core,2026-10-09,resolved,2,Service Desk
+INC10190,Incident,Acesso e senha,dcrj2-esx08,true,Erro 500 no extrato,2026-08-27,resolved,2,Infra Baremetal
+INC10191,Incident,Banco de dados,brm-db-02,true,Switch com porta em erro,2026-09-23,resolved,1,Rede
+INC10192,Incident,Banco de dados,dcrj2-esx14,true,Switch com porta em erro,2026-10-26,resolved,3,Service Desk
+INC10193,Incident,Rede e conectividade,dcrj2-esx08,true,Reinício inesperado do serviço de autenticação,2026-08-23,resolved,4,Rede
+INC10194,Incident,Software - Aplicação,dcrj2-esx14,true,Link redundante caiu no DC-RJ2,2026-10-26,resolved,3,Sustentação Aplicações
+INC10195,Incident,Acesso e senha,dcsp1-esx03,true,Switch com porta em erro,2026-10-09,resolved,4,Sustentação Aplicações
+INC10196,Incident,Software - Aplicação,dcsp1-esx05,false,Backup noturno não concluiu,2026-09-01,resolved,3,Service Desk
+INC10197,Incident,Sistema operacional,dcrj2-esx14,true,Fila de boletos acumulando,2026-10-01,resolved,1,Service Desk
+INC10198,Incident,Armazenamento,dcrj2-san01,true,Fila de boletos acumulando,2026-10-24,resolved,2,Service Desk
+INC10199,Incident,Sistema operacional,dcrj2-esx14,true,Fila de boletos acumulando,2026-09-09,resolved,3,Service Desk
+INC10200,Incident,Armazenamento,dcsp1-san02,true,Switch com porta em erro,2026-10-12,resolved,3,Rede
+INC10201,Incident,Software - Aplicação,dcrj2-esx11,false,Timeout na integração com o core,2026-09-14,resolved,1,Infra Baremetal
+INC10202,Incident,Hardware - Memória,dcrj2-esx07,true,Switch com porta em erro,2026-09-02,resolved,2,Infra Baremetal
+INC10203,Incident,Banco de dados,dcsp1-san02,true,Link redundante caiu no DC-RJ2,2026-09-03,resolved,4,Sustentação Aplicações
+INC10204,Incident,Banco de dados,dcrj2-san01,true,Timeout na integração com o core,2026-08-20,resolved,3,Service Desk
+INC10205,Incident,Armazenamento,brm-api-07,true,Erro 500 no extrato,2026-08-28,in_progress,2,Infra Baremetal
+INC10206,Incident,Rede e conectividade,dcrj2-esx14,true,Falha de memória ECC no host,2026-08-28,resolved,3,Service Desk
+INC10207,Incident,Hardware - Memória,dcsp1-esx05,false,Disco acima de 90% no banco de pedidos,2026-09-29,resolved,4,Rede
+INC10208,Incident,Sistema operacional,dcrj2-esx08,true,Switch com porta em erro,2026-09-07,resolved,1,Infra Baremetal
+INC10209,Incident,Banco de dados,dcsp1-san02,true,Disco acima de 90% no banco de pedidos,2026-10-07,resolved,1,Rede
+INC10210,Incident,Software - Aplicação,brm-api-07,true,Erro 500 no extrato,2026-08-27,resolved,1,Infra Baremetal
+INC10211,Incident,Sistema operacional,brm-db-02,true,Reinício inesperado do serviço de autenticação,2026-09-06,resolved,1,Infra Baremetal
+INC10212,Incident,Armazenamento,dcrj2-esx07,true,Fila de boletos acumulando,2026-09-25,resolved,3,Infra Baremetal
+INC10213,Incident,Sistema operacional,dcrj2-san01,false,Falha de memória ECC no host,2026-09-12,resolved,3,Rede
+INC10214,Incident,Sistema operacional,dcrj2-san01,true,Fila de boletos acumulando,2026-10-18,resolved,3,Sustentação Aplicações
+INC10215,Incident,Armazenamento,dcrj2-esx08,true,Backup noturno não concluiu,2026-09-15,resolved,3,Infra Baremetal
+INC10216,Incident,Sistema operacional,dcrj2-esx08,true,Link redundante caiu no DC-RJ2,2026-08-26,resolved,4,Service Desk
+INC10217,Incident,Sistema operacional,dcsp1-san02,true,Usuário sem acesso ao sistema de crédito,2026-08-30,resolved,3,Sustentação Aplicações
+INC10218,Incident,Banco de dados,brm-api-07,true,Switch com porta em erro,2026-10-03,resolved,3,Rede
+INC10219,Incident,Rede e conectividade,dcrj2-san01,true,Usuário sem acesso ao sistema de crédito,2026-08-21,resolved,2,Sustentação Aplicações
+INC10220,Incident,Hardware - Memória,dcrj2-esx07,false,Latência alta na API de pagamentos,2026-09-22,resolved,4,Service Desk
+INC10221,Incident,Hardware - Memória,dcrj2-esx11,true,Falha de memória ECC no host,2026-09-18,resolved,4,Infra Baremetal
+INC10222,Incident,Banco de dados,dcrj2-esx08,true,Job de conciliação travado,2026-08-21,in_progress,3,Sustentação Aplicações
+INC10223,Incident,Software - Aplicação,dcrj2-esx08,true,Disco acima de 90% no banco de pedidos,2026-08-24,resolved,2,Rede
+INC10224,Incident,Acesso e senha,dcsp1-esx03,true,Falha de memória ECC no host,2026-10-03,resolved,2,Infra Baremetal
+INC10225,Incident,Software - Aplicação,dcsp1-esx03,true,Usuário sem acesso ao sistema de crédito,2026-09-09,resolved,1,Service Desk
+INC10226,Incident,Armazenamento,dcsp1-san02,true,Backup noturno não concluiu,2026-09-20,resolved,2,Sustentação Aplicações
+INC10227,Incident,Hardware - Memória,dcrj2-san01,true,Usuário sem acesso ao sistema de crédito,2026-08-22,resolved,4,Service Desk
+INC10228,Incident,Sistema operacional,brm-api-07,false,Disco acima de 90% no banco de pedidos,2026-10-06,resolved,2,Service Desk
+INC10229,Incident,Rede e conectividade,dcsp1-san02,true,Backup noturno não concluiu,2026-09-26,resolved,4,Service Desk
+INC10230,Incident,Armazenamento,dcsp1-san02,false,Backup noturno não concluiu,2026-09-28,resolved,2,Service Desk
+INC10231,Incident,Sistema operacional,dcrj2-san01,true,Erro 500 no extrato,2026-10-05,resolved,2,Rede
+INC10232,Incident,Software - Aplicação,dcrj2-esx14,true,Backup noturno não concluiu,2026-10-15,resolved,3,Infra Baremetal
+INC10233,Incident,Rede e conectividade,brm-api-07,true,Certificado expirado no gateway,2026-10-11,resolved,3,Rede
+INC10234,Incident,Hardware - Memória,dcsp1-san02,false,Disco acima de 90% no banco de pedidos,2026-10-13,resolved,4,Sustentação Aplicações
+INC10235,Incident,Sistema operacional,dcrj2-san01,true,Reinício inesperado do serviço de autenticação,2026-10-23,resolved,3,Infra Baremetal
+INC10236,Incident,Armazenamento,brm-api-07,true,Link redundante caiu no DC-RJ2,2026-09-01,resolved,1,Sustentação Aplicações
+INC10237,Incident,Hardware - Memória,dcrj2-esx07,true,Disco acima de 90% no banco de pedidos,2026-09-29,resolved,2,Rede
+INC10238,Incident,Software - Aplicação,brm-api-07,true,Disco acima de 90% no banco de pedidos,2026-10-06,resolved,2,Service Desk
+INC10239,Incident,Acesso e senha,dcrj2-san01,false,Latência alta na API de pagamentos,2026-08-27,in_progress,1,Infra Baremetal
+INC10240,Incident,Acesso e senha,dcsp1-san02,true,Usuário sem acesso ao sistema de crédito,2026-09-08,resolved,4,Service Desk
+INC10241,Incident,Armazenamento,dcsp1-san02,true,Certificado expirado no gateway,2026-10-02,resolved,3,Infra Baremetal
+INC10242,Incident,Acesso e senha,brm-api-07,true,Erro 500 no extrato,2026-08-20,resolved,2,Rede
+INC10243,Incident,Rede e conectividade,dcsp1-esx05,true,Timeout na integração com o core,2026-10-17,resolved,4,Rede
+INC10244,Incident,Rede e conectividade,brm-api-07,true,Falha de memória ECC no host,2026-10-11,resolved,4,Infra Baremetal
+INC10245,Incident,Banco de dados,dcrj2-san01,true,Certificado expirado no gateway,2026-10-18,resolved,2,Rede
+INC10246,Incident,Sistema operacional,dcrj2-esx08,true,Backup noturno não concluiu,2026-09-29,resolved,2,Service Desk
+INC10247,Incident,Hardware - Memória,dcsp1-esx03,true,Certificado expirado no gateway,2026-09-20,resolved,4,Service Desk
+INC10248,Incident,Software - Aplicação,brm-db-02,true,Fila de boletos acumulando,2026-10-21,resolved,3,Sustentação Aplicações
+INC10249,Incident,Armazenamento,dcsp1-esx03,false,Erro 500 no extrato,2026-10-17,resolved,1,Rede
+INC10250,Incident,Acesso e senha,dcrj2-esx08,true,Link redundante caiu no DC-RJ2,2026-09-18,resolved,2,Sustentação Aplicações
+INC10251,Incident,Banco de dados,dcrj2-san01,true,Falha de memória ECC no host,2026-10-10,resolved,4,Rede
+INC10252,Incident,Acesso e senha,dcrj2-esx11,true,Certificado expirado no gateway,2026-10-17,resolved,4,Infra Baremetal
+INC10253,Incident,Rede e conectividade,dcrj2-esx14,true,Certificado expirado no gateway,2026-09-17,resolved,4,Sustentação Aplicações
+INC10254,Incident,Sistema operacional,dcsp1-san02,true,Backup noturno não concluiu,2026-10-07,resolved,1,Infra Baremetal
+INC10255,Incident,Acesso e senha,dcrj2-esx14,true,Host sem resposta após atualização,2026-09-07,resolved,2,Sustentação Aplicações
+INC10256,Incident,Sistema operacional,dcsp1-san02,true,Sessão derrubando em lote no internet banking,2026-10-26,in_progress,1,Infra Baremetal
+INC10257,Incident,Sistema operacional,dcsp1-esx05,true,Timeout na integração com o core,2026-09-29,resolved,1,Sustentação Aplicações
+INC10258,Incident,Hardware - Memória,brm-api-07,true,Disco acima de 90% no banco de pedidos,2026-10-18,resolved,3,Infra Baremetal
+INC10259,Incident,Sistema operacional,dcrj2-esx08,true,Job de conciliação travado,2026-10-05,resolved,1,Rede
+INC10260,Incident,Banco de dados,dcsp1-esx05,true,Backup noturno não concluiu,2026-09-15,resolved,4,Rede
+INC10261,Incident,Rede e conectividade,dcrj2-esx14,true,Sessão derrubando em lote no internet banking,2026-10-17,resolved,3,Service Desk
+INC10262,Incident,Acesso e senha,dcsp1-esx03,true,Falha de memória ECC no host,2026-10-23,resolved,3,Infra Baremetal
+INC10263,Incident,Software - Aplicação,dcrj2-esx07,false,Sessão derrubando em lote no internet banking,2026-09-15,resolved,2,Rede
+INC10264,Incident,Acesso e senha,dcrj2-esx14,true,Backup noturno não concluiu,2026-09-05,resolved,4,Sustentação Aplicações
+INC10265,Incident,Acesso e senha,brm-api-07,true,Switch com porta em erro,2026-09-12,resolved,4,Infra Baremetal
+INC10266,Incident,Armazenamento,dcsp1-esx03,true,Timeout na integração com o core,2026-08-26,resolved,3,Sustentação Aplicações
+INC10267,Incident,Hardware - Memória,dcrj2-esx08,true,Fila de boletos acumulando,2026-10-06,resolved,4,Service Desk
+INC10268,Incident,Software - Aplicação,dcrj2-esx14,false,Timeout na integração com o core,2026-09-01,resolved,2,Sustentação Aplicações
+INC10269,Incident,Acesso e senha,dcsp1-esx05,true,Erro 500 no extrato,2026-09-22,resolved,2,Sustentação Aplicações
+INC10270,Incident,Hardware - Memória,dcrj2-esx07,true,Sessão derrubando em lote no internet banking,2026-09-27,resolved,4,Infra Baremetal
+INC10271,Incident,Software - Aplicação,dcsp1-san02,true,Falha de memória ECC no host,2026-09-02,resolved,4,Rede
+INC10272,Incident,Rede e conectividade,dcsp1-esx03,true,Usuário sem acesso ao sistema de crédito,2026-09-13,resolved,3,Service Desk
+INC10273,Incident,Armazenamento,dcrj2-esx11,true,Switch com porta em erro,2026-08-25,in_progress,3,Rede
+INC10274,Incident,Armazenamento,dcrj2-esx08,true,Latência alta na API de pagamentos,2026-10-11,resolved,4,Infra Baremetal
+INC10275,Incident,Banco de dados,brm-api-07,true,Link redundante caiu no DC-RJ2,2026-09-12,resolved,1,Service Desk
+INC10276,Incident,Armazenamento,dcrj2-esx11,true,Disco acima de 90% no banco de pedidos,2026-09-02,resolved,2,Sustentação Aplicações
+INC10277,Incident,Hardware - Memória,dcrj2-esx08,true,Sessão derrubando em lote no internet banking,2026-08-31,resolved,3,Rede
+INC10278,Incident,Sistema operacional,dcrj2-esx11,true,Erro 500 no extrato,2026-10-13,resolved,2,Infra Baremetal
+INC10279,Incident,Banco de dados,brm-api-07,true,Host sem resposta após atualização,2026-10-24,resolved,3,Rede
+INC10280,Incident,Armazenamento,dcsp1-san02,true,Fila de boletos acumulando,2026-09-09,resolved,1,Infra Baremetal
+INC10281,Incident,Banco de dados,dcrj2-san01,true,Latência alta na API de pagamentos,2026-09-15,resolved,4,Service Desk
+INC10282,Incident,Armazenamento,dcrj2-esx08,true,Usuário sem acesso ao sistema de crédito,2026-09-06,resolved,3,Infra Baremetal
+INC10283,Incident,Banco de dados,brm-app-04,true,Timeout na integração com o core,2026-09-20,resolved,4,Service Desk
+INC10284,Incident,Sistema operacional,dcrj2-esx14,true,Reinício inesperado do serviço de autenticação,2026-09-01,resolved,1,Rede
+INC10285,Incident,Hardware - Memória,brm-app-04,true,Fila de boletos acumulando,2026-10-11,resolved,1,Service Desk
+INC10286,Incident,Sistema operacional,brm-db-02,true,Disco acima de 90% no banco de pedidos,2026-09-19,resolved,2,Sustentação Aplicações
+INC10287,Incident,Hardware - Memória,dcrj2-esx07,true,Fila de boletos acumulando,2026-08-20,resolved,1,Infra Baremetal
+INC10288,Incident,Armazenamento,brm-app-04,true,Usuário sem acesso ao sistema de crédito,2026-10-09,resolved,4,Sustentação Aplicações
+INC10289,Incident,Banco de dados,brm-db-02,true,Timeout na integração com o core,2026-08-30,resolved,1,Service Desk
+INC10290,Incident,Rede e conectividade,dcrj2-esx11,true,Reinício inesperado do serviço de autenticação,2026-08-28,in_progress,4,Infra Baremetal
+INC10291,Incident,Armazenamento,dcrj2-esx14,true,Disco acima de 90% no banco de pedidos,2026-09-28,resolved,1,Sustentação Aplicações
+INC10292,Incident,Banco de dados,dcrj2-esx07,true,Fila de boletos acumulando,2026-08-27,resolved,2,Infra Baremetal
+INC10293,Incident,Armazenamento,dcrj2-esx07,true,Falha de memória ECC no host,2026-08-31,resolved,3,Service Desk
+INC10294,Incident,Armazenamento,dcsp1-esx03,true,Falha de memória ECC no host,2026-09-08,resolved,1,Infra Baremetal
+INC10295,Incident,Acesso e senha,brm-app-04,true,Disco acima de 90% no banco de pedidos,2026-09-29,resolved,1,Sustentação Aplicações
+INC10296,Incident,Hardware - Memória,dcsp1-san02,true,Job de conciliação travado,2026-10-09,resolved,2,Service Desk
+INC10297,Incident,Hardware - Memória,brm-db-02,true,Sessão derrubando em lote no internet banking,2026-09-07,resolved,1,Rede
+INC10298,Incident,Sistema operacional,dcrj2-esx07,true,Host sem resposta após atualização,2026-10-15,resolved,4,Service Desk
+INC10299,Incident,Sistema operacional,dcrj2-esx07,true,Falha de memória ECC no host,2026-10-03,resolved,4,Rede
+INC10300,Incident,Armazenamento,dcsp1-esx05,true,Disco acima de 90% no banco de pedidos,2026-09-20,resolved,1,Service Desk
+INC10301,Incident,Hardware - Memória,dcrj2-esx11,true,Switch com porta em erro,2026-08-28,resolved,1,Sustentação Aplicações
+INC10302,Incident,Acesso e senha,dcsp1-esx03,true,Erro 500 no extrato,2026-08-27,resolved,4,Infra Baremetal
+INC10303,Incident,Banco de dados,dcsp1-esx03,true,Usuário sem acesso ao sistema de crédito,2026-09-20,resolved,2,Sustentação Aplicações
+INC10304,Incident,Sistema operacional,dcrj2-esx14,true,Certificado expirado no gateway,2026-09-26,resolved,2,Rede
+INC10305,Incident,Rede e conectividade,brm-app-04,true,Host sem resposta após atualização,2026-08-26,resolved,1,Service Desk
+INC10306,Incident,Software - Aplicação,dcsp1-esx03,true,Switch com porta em erro,2026-09-01,resolved,2,Sustentação Aplicações
+INC10307,Incident,Armazenamento,dcsp1-esx03,true,Falha de memória ECC no host,2026-10-01,in_progress,2,Sustentação Aplicações
+INC10308,Incident,Hardware - Memória,brm-db-02,true,Backup noturno não concluiu,2026-09-24,resolved,2,Sustentação Aplicações
+INC10309,Incident,Hardware - Memória,dcrj2-san01,true,Fila de boletos acumulando,2026-08-29,resolved,2,Rede
+INC10310,Incident,Acesso e senha,dcrj2-san01,true,Erro 500 no extrato,2026-09-21,resolved,3,Service Desk
+INC10311,Incident,Hardware - Memória,dcrj2-esx14,true,Link redundante caiu no DC-RJ2,2026-10-05,resolved,1,Rede
+INC10312,Incident,Software - Aplicação,dcsp1-esx05,true,Certificado expirado no gateway,2026-08-22,resolved,3,Rede
+INC10313,Incident,Acesso e senha,dcrj2-esx08,true,Certificado expirado no gateway,2026-10-05,resolved,3,Infra Baremetal
+INC10314,Incident,Acesso e senha,dcrj2-esx11,true,Erro 500 no extrato,2026-09-16,resolved,2,Service Desk
+INC10315,Incident,Armazenamento,dcsp1-esx03,true,Host sem resposta após atualização,2026-10-09,resolved,2,Infra Baremetal
+INC10316,Incident,Banco de dados,brm-app-04,true,Certificado expirado no gateway,2026-10-14,resolved,4,Infra Baremetal
+INC10317,Incident,Hardware - Memória,dcrj2-esx14,true,Host sem resposta após atualização,2026-09-04,resolved,4,Service Desk
+INC10318,Incident,Acesso e senha,dcrj2-esx08,true,Fila de boletos acumulando,2026-08-29,resolved,1,Rede
+INC10319,Incident,Hardware - Memória,dcsp1-esx05,true,Falha de memória ECC no host,2026-10-13,resolved,4,Infra Baremetal
+INC10320,Incident,Sistema operacional,dcrj2-san01,true,Disco acima de 90% no banco de pedidos,2026-09-12,resolved,4,Sustentação Aplicações

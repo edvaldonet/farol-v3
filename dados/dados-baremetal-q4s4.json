@@ -1,0 +1,280 @@
+{
+  "meta": {
+    "marca": "FAROL",
+    "marcaSufixo": "Computing",
+    "visao": "Visão Produtos",
+    "icone": true,
+    "sprint": "Q4S4",
+    "fech": "09/12/2026",
+    "headline": "O adensamento de brownfield que liberou *30%* dos nossos servidores físicos.",
+    "sub": "8 entregas no ar · 3 PLUS+ absorvidos · 12 racks liberados no DC-RJ2",
+    "tema": "brownfield",
+    "plano": 8,
+    "plus": 3,
+    "bau": 41,
+    "sla": "96%",
+    "enc": 8,
+    "abe": 3,
+    "tra": 0,
+    "can": 1,
+    "prox": "Q4S5",
+    "proxitens": "Segundo ciclo de adensamento no DC-SP1\nRollout do padrão único de rack em 4 DCs\nRenovação de 60 servidores no EOL 2026 (condicionada ao CAPEX)",
+    "pilarNotas": {
+      "1": "Migração de cargas segue o ritmo da janela do core",
+      "3": "EOL 2026 aguardando CAPEX",
+      "4": "Contrato 24x7 travado no jurídico"
+    },
+    "proxAbertura": "12/12/2026",
+    "periodo": "Q4 · 2026",
+    "bauNota": "Volume 21% acima da média por causa do incidente de superaquecimento no DC-RJ2.",
+    "fontes": "Jira BRM · ServiceNow · fechamento 09/12/2026 18h"
+  },
+  "vis": {
+    "hero": true,
+    "destaques": true,
+    "npd": true,
+    "pilares": true,
+    "evolucao": true,
+    "backlog": true,
+    "radar": true,
+    "proxima": true,
+    "glossario": true
+  },
+  "assunto": "FAROL Computing · Q4S4: 6 entregas",
+  "preheader": "Q4S4 · 6 entregas no ar · 30% menos footprint físico · 3 PLUS+ absorvidos · 3 pontos de atenção",
+  "kpis": [
+    {
+      "valor": "8",
+      "rotulo": "entregas no ar",
+      "delta": "+3 vs Q4S3",
+      "tom": "up"
+    },
+    {
+      "valor": "30%",
+      "rotulo": "menos footprint físico",
+      "delta": "12 racks liberados",
+      "tom": "up"
+    },
+    {
+      "valor": "R$ 2,3 M",
+      "rotulo": "economia recorrente por ano",
+      "delta": "96 servidores desligados",
+      "tom": "up"
+    },
+    {
+      "valor": "1.240",
+      "rotulo": "servidores com firmware em dia",
+      "delta": "100% do parque",
+      "tom": "neutro"
+    }
+  ],
+  "entregas": [
+    {
+      "pilar": 1,
+      "titulo": "Adensamento de brownfield no DC-RJ2",
+      "de": "64 servidores",
+      "para": "45 servidores",
+      "publico": "30% menos footprint · 12 racks liberados",
+      "contexto": "Consolidação em virtualização: mesmo serviço, 19 máquinas a menos.",
+      "status": "ENCERRADO",
+      "plus": false
+    },
+    {
+      "pilar": 1,
+      "titulo": "Descomissionamento de 96 servidores legados",
+      "de": "96 servidores ligados",
+      "para": "0 em produção",
+      "publico": "R$ 2,3 M/ano · 4,1 MWh",
+      "contexto": "Carga migrada para o parque novo e equipamento devolvido ao fornecedor.",
+      "status": "ENCERRADO",
+      "plus": false
+    },
+    {
+      "pilar": 2,
+      "titulo": "Provisionamento baremetal automatizado",
+      "de": "6 h de instalação manual",
+      "para": "35 min",
+      "publico": "240 instalações/ano · 18 racks",
+      "contexto": "PXE + Ironic: o rack sai do zero sem ninguém tocar na máquina.",
+      "status": "ENCERRADO",
+      "plus": false
+    },
+    {
+      "pilar": 3,
+      "titulo": "Ciclo de firmware em 100% do parque",
+      "de": "17% do parque desatualizado",
+      "para": "0%",
+      "publico": "1.240 servidores físicos",
+      "contexto": "Ciclo automatizado por Redfish, sem janela manual por rack.",
+      "status": "ENCERRADO",
+      "plus": false
+    },
+    {
+      "pilar": 3,
+      "titulo": "Padrão único de rack em 9 data centers",
+      "de": "3 padrões de rack",
+      "para": "1 padrão",
+      "publico": "212 racks padronizados",
+      "contexto": "Densidade e energia iguais em todo lugar: menos improviso na expansão.",
+      "status": "ENCERRADO",
+      "plus": false
+    },
+    {
+      "pilar": 0,
+      "titulo": "Contenção do incidente de superaquecimento no DC-RJ2",
+      "de": "40 min de indisponibilidade",
+      "para": "4 min",
+      "publico": "31 serviços críticos",
+      "contexto": "Alerta por sensor de temperatura e failover automático de rack.",
+      "status": "ENCERRADO",
+      "plus": true
+    }
+  ],
+  "pilares": [
+    {
+      "id": 1,
+      "nome": "Eficiência de infra",
+      "cor": "#CC092F",
+      "planejado": 3,
+      "feito": 2,
+      "nota": "Migração de cargas segue o ritmo da janela do core"
+    },
+    {
+      "id": 2,
+      "nome": "Automação e self-service",
+      "cor": "#2E90FA",
+      "planejado": 2,
+      "feito": 2,
+      "nota": ""
+    },
+    {
+      "id": 3,
+      "nome": "Modernização de plataforma",
+      "cor": "#12B76A",
+      "planejado": 3,
+      "feito": 2,
+      "nota": "EOL 2026 aguardando CAPEX"
+    },
+    {
+      "id": 4,
+      "nome": "Sustentação e ciclo de vida",
+      "cor": "#EE2E6B",
+      "planejado": 3,
+      "feito": 2,
+      "nota": "Contrato 24x7 travado no jurídico"
+    }
+  ],
+  "naoPlanejado": {
+    "plano": 8,
+    "fora": 3,
+    "plus": {
+      "total": 3,
+      "itens": [
+        {
+          "nome": "Inventário automático do parque via Redfish",
+          "nota": ""
+        },
+        {
+          "nome": "Substituição de 12 switches ToR fora de garantia",
+          "nota": ""
+        },
+        {
+          "nome": "Contenção do incidente de superaquecimento no DC-RJ2",
+          "nota": ""
+        }
+      ]
+    },
+    "bau": {
+      "atendimentos": 41,
+      "sla": "96%",
+      "ofensores": [
+        {
+          "nome": "Hardware / troca de componente",
+          "qtd": 18
+        },
+        {
+          "nome": "Rede e conectividade",
+          "qtd": 11
+        }
+      ],
+      "nota": "Volume 21% acima da média por causa do incidente de superaquecimento no DC-RJ2."
+    }
+  },
+  "sprints": [
+    {
+      "nome": "Q4S4",
+      "planejado": 8,
+      "entregue": 8
+    }
+  ],
+  "backlog": [
+    {
+      "nome": "Encerrados",
+      "qtd": 8,
+      "cor": "#12B76A"
+    },
+    {
+      "nome": "Abertos",
+      "qtd": 3,
+      "cor": "#2E90FA"
+    },
+    {
+      "nome": "Cancelados",
+      "qtd": 1,
+      "cor": "#8A8A96"
+    }
+  ],
+  "atencoes": [
+    {
+      "severidade": "bloqueia",
+      "titulo": "EOL 2026 depende do CAPEX aprovado",
+      "risco": "Sem decisão até 15/12, 60 servidores entram em janeiro fora de garantia.",
+      "dono": "@gestão de infra",
+      "pedido": "decisão de CAPEX até 15/12"
+    },
+    {
+      "severidade": "risco",
+      "titulo": "Janela de manutenção do core limita a migração de cargas",
+      "risco": "2 cargas por madrugada empurram o adensamento do DC-SP1 para o fim de janeiro.",
+      "dono": "@time-core",
+      "pedido": "janela extra de 4 h em 16/12"
+    },
+    {
+      "severidade": "observacao",
+      "titulo": "Contrato 24x7 travado no jurídico",
+      "risco": "Hardware crítico segue sem SLA formal de reposição de peça.",
+      "dono": "@jurídico",
+      "pedido": "assinatura até 18/12"
+    }
+  ],
+  "atencaoRodape": "",
+  "proxima": {
+    "sprint": "Q4S5",
+    "abertura": "12/12/2026",
+    "itens": [
+      "Segundo ciclo de adensamento no DC-SP1",
+      "Rollout do padrão único de rack em 4 DCs",
+      "Renovação de 60 servidores no EOL 2026 (condicionada ao CAPEX)"
+    ],
+    "cta": "Ver o farol completo",
+    "cta_url": "#"
+  },
+  "glossario": [
+    {
+      "termo": "PLUS+",
+      "def": "entrega feita sem estar no plano da sprint"
+    },
+    {
+      "termo": "BAU",
+      "def": "atendimentos do dia a dia abertos no ServiceNow"
+    },
+    {
+      "termo": "Transbordo",
+      "def": "card que não fechou e foi carregado para a sprint seguinte"
+    },
+    {
+      "termo": "Pilar",
+      "def": "frente estratégica usada para classificar a entrega"
+    }
+  ]
+}
