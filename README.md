@@ -6,6 +6,20 @@ página pronta para apresentar — e em PNG, PDF ou HTML de e-mail.
 
 Não precisa de servidor, banco nem instalação: abrir o arquivo no navegador.
 
+## Baixar
+
+O arquivo pronto está versionado no repositório: **[`FAROL.zip`](FAROL.zip)**
+(14,5 MB). Clique nele e use o botão **Download** (ícone de seta, à direita).
+
+Esse caminho não passa por `codeload.github.com`, que algumas redes
+corporativas bloqueiam — por isso o zip está no repositório em vez de só no
+botão verde *Code → Download ZIP*.
+
+Link direto, se preferir:
+`https://raw.githubusercontent.com/edvaldonet/farol-v3/main/FAROL.zip`
+
+Depois de extrair, o projeto inteiro está em `FAROL/`.
+
 ## Como usar (5 passos)
 
 1. Abra **`painel-farol.html`** (duplo clique).
